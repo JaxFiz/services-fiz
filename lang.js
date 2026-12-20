@@ -1,0 +1,61 @@
+// French is the default text in index.html. English is shown when the
+// visitor's device is set to English, or when they press the EN button.
+var EN = {
+  nav_services: "Services", nav_photos: "Photos", nav_quote: "Get a quote",
+  hero_title: "Crystal-clear pools and spas, without the hassle.",
+  hero_text: "Pool and spa openings, closings and maintenance in Québec City and Lévis. Book now for next season.",
+  hero_cta: "Book your spring opening", hero_call: "Call",
+  services_title: "Our services",
+  services_lead: "Everything your pool or spa needs, from the first swim to the last.",
+  s1_title: "Pool opening", s1_text: "Cover removal, equipment start-up, cleaning and water balancing so you're ready to swim.",
+  s2_title: "Pool closing", s2_text: "Winterizing lines and equipment, water treatment and cover installation.",
+  s3_title: "Weekly maintenance", s3_text: "Vacuuming, skimming, filter care and water testing on a regular schedule.",
+  s4_title: "Spa care", s4_text: "Draining, cleaning, filter changes and water treatment for spas and hot tubs.",
+  s5_title: "Green pool cleanup", s5_text: "Algae treatment to bring a neglected pool back to clear water.",
+  gallery_title: "Our work", gallery_lead: "A few of the pools and spas we take care of.",
+  g1: "Spring opening", g2: "Weekly maintenance", g3: "Spa care",
+  g4: "Green pool, before and after", g5: "Pool cleaning", g6: "Fall closing",
+  contact_title: "Get in touch",
+  contact_lead: "Spots for next season fill up fast. Ask for your free quote.",
+  c_phone: "Phone:", c_email: "Email:", c_area: "Service area:", c_area_val: "Québec City and Lévis",
+  c_hours: "Hours:", c_hours_val: "7 days a week, all day",
+  f_name: "Name", f_contact: "Phone or email", f_service: "Service needed", f_other: "Other",
+  f_message: "Message", f_send: "Send request",
+  footer: "Pool and spa services in Québec City and Lévis"
+};
+var FR = {};
+document.querySelectorAll("[data-i18n]").forEach(function (el) {
+  FR[el.dataset.i18n] = el.textContent;
+});
+var meta = {
+  fr: { title: document.title, toggle: "EN", label: "Switch to English" },
+  en: { title: "Services Fiz | Pool & Spa Services in Québec City and Lévis", toggle: "FR", label: "Passer au français" }
+};
+
+function setLang(lang) {
+  var dict = lang === "en" ? EN : FR;
+  document.querySelectorAll("[data-i18n]").forEach(function (el) {
+    var text = dict[el.dataset.i18n];
+    if (text) el.textContent = text;
+  });
+  document.documentElement.lang = lang;
+  document.title = meta[lang].title;
+  var btn = document.getElementById("lang-toggle");
+  btn.textContent = meta[lang].toggle;
+  btn.setAttribute("aria-label", meta[lang].label);
+  currentLang = lang;
+}
+
+var saved = null;
+try { saved = localStorage.getItem("lang"); } catch (e) {}
+var deviceLang = (navigator.language || "fr").toLowerCase();
+var currentLang = "fr";
+setLang(saved || (deviceLang.indexOf("en") === 0 ? "en" : "fr"));
+
+document.getElementById("lang-toggle").addEventListener("click", function () {
+  var next = currentLang === "fr" ? "en" : "fr";
+  setLang(next);
+  try { localStorage.setItem("lang", next); } catch (e) {}
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
