@@ -1,6 +1,11 @@
 // French is the default text in index.html. English is shown when the
 // visitor's device is set to English, or when they press the EN button.
 var EN = {
+  banner: "❄️ Closed for the winter. Book your pool opening for summer now!",
+  hero_badge: "☀️ 2027 season: now booking",
+  p1_t: "Local business", p1: "Serving Québec City and Lévis",
+  p2_t: "7 days a week", p2: "Available all summer long",
+  p3_t: "Fast quotes", p3: "We get back to you quickly",
   nav_services: "Services", nav_photos: "Photos", nav_quote: "Get a quote",
   hero_title: "Crystal-clear pools and spas, without the hassle.",
   hero_text: "Pool and spa openings, closings and maintenance in Québec City and Lévis. Book now for next season.",
@@ -18,7 +23,7 @@ var EN = {
   contact_title: "Get in touch",
   contact_lead: "Spots for next season fill up fast. Ask for your free quote.",
   c_phone: "Phone:", c_email: "Email:", c_area: "Service area:", c_area_val: "Québec City and Lévis",
-  c_hours: "Hours:", c_hours_val: "7 days a week, all day",
+  c_hours: "Hours:", c_hours_val: "7 days a week in season (closed in winter)",
   f_name: "Name", f_contact: "Phone or email", f_service: "Service needed", f_other: "Other",
   f_message: "Message", f_send: "Send request",
   footer: "Pool and spa services in Québec City and Lévis"

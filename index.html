@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="season-banner" data-i18n="banner">❄️ Fermé pour l'hiver. Réservez dès maintenant votre ouverture de piscine pour l'été!</div>
   <header class="site-header">
     <div class="container nav">
       <a href="#top" class="logo">Services <span>Fiz</span></a>
@@ -22,13 +23,24 @@
 
   <main id="top">
     <section class="hero">
-      <div class="container">
+      <div class="sun" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <span class="badge" data-i18n="hero_badge">☀️ Saison 2027 : réservations ouvertes</span>
         <h1 data-i18n="hero_title">Des piscines et des spas impeccables, sans tracas.</h1>
         <p data-i18n="hero_text">Ouverture, fermeture et entretien de piscines et spas à Québec et Lévis. Réservez dès maintenant pour la prochaine saison.</p>
         <div class="hero-actions">
           <a href="#contact" class="btn" data-i18n="hero_cta">Réserver mon ouverture</a>
           <a href="tel:[PHONE-DIGITS]" class="btn btn-outline"><span data-i18n="hero_call">Appelez-nous</span> [PHONE]</a>
         </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64 C240,120 480,0 720,48 C960,96 1200,24 1440,64 L1440,120 L0,120 Z"/></svg>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div class="perk"><span>📍</span><div><strong data-i18n="p1_t">Entreprise locale</strong><p data-i18n="p1">Au service de Québec et de Lévis</p></div></div>
+        <div class="perk"><span>📅</span><div><strong data-i18n="p2_t">7 jours sur 7</strong><p data-i18n="p2">Disponibles tout l'été</p></div></div>
+        <div class="perk"><span>💬</span><div><strong data-i18n="p3_t">Soumission rapide</strong><p data-i18n="p3">Une réponse dans les meilleurs délais</p></div></div>
       </div>
     </section>
 
@@ -90,7 +102,7 @@
             <li><strong data-i18n="c_phone">Téléphone :</strong> <a href="tel:[PHONE-DIGITS]">[PHONE]</a></li>
             <li><strong data-i18n="c_email">Courriel :</strong> <a href="mailto:[EMAIL]">[EMAIL]</a></li>
             <li><strong data-i18n="c_area">Secteur desservi :</strong> <span data-i18n="c_area_val">Québec et Lévis</span></li>
-            <li><strong data-i18n="c_hours">Heures :</strong> <span data-i18n="c_hours_val">7 jours sur 7, toute la journée</span></li>
+            <li><strong data-i18n="c_hours">Heures :</strong> <span data-i18n="c_hours_val">7 jours sur 7 en saison (fermé l'hiver)</span></li>
           </ul>
         </div>
         <form class="quote-form" action="mailto:[EMAIL]" method="post" enctype="text/plain">
