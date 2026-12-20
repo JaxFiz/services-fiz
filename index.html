@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services Fiz | Pool &amp; Spa Services</title>
+  <meta name="description" content="Services Fiz: pool and spa opening, closing, maintenance and repair in [SERVICE AREA].">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="logo">Services <span>Fiz</span></a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#gallery">Photos</a>
+        <a href="#contact" class="btn btn-small">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1>Crystal-clear pools and spas, without the hassle.</h1>
+        <p>Openings, closings, weekly maintenance and repairs in [SERVICE AREA]. Book now for next season.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn">Book your spring opening</a>
+          <a href="tel:[PHONE-DIGITS]" class="btn btn-outline">Call [PHONE]</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Services</h2>
+        <p class="lead">Everything your pool or spa needs, from the first swim to the last.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">☀️</div>
+            <h3>Pool opening</h3>
+            <p>Cover removal, equipment start-up, cleaning and water balancing so you're ready to swim.</p>
+          </article>
+          <article class="card">
+            <div class="icon">❄️</div>
+            <h3>Pool closing</h3>
+            <p>Winterizing lines and equipment, chemical treatment and cover installation.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🧪</div>
+            <h3>Weekly maintenance</h3>
+            <p>Vacuuming, skimming, filter care and water testing on a regular schedule.</p>
+          </article>
+          <article class="card">
+            <div class="icon">♨️</div>
+            <h3>Spa &amp; hot tub care</h3>
+            <p>Draining, cleaning, filter changes and water treatment for spas and hot tubs.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🔧</div>
+            <h3>Repairs</h3>
+            <p>Pumps, filters, heaters and leaks diagnosed and fixed quickly.</p>
+          </article>
+          <article class="card">
+            <div class="icon">💧</div>
+            <h3>Green pool cleanup</h3>
+            <p>Algae treatment and recovery to bring a neglected pool back to clear water.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <h2>Our work</h2>
+        <p class="lead">A few of the pools and spas we take care of.</p>
+        <div class="gallery">
+          <figure><div class="ph">Photo 1</div><figcaption>Spring opening</figcaption></figure>
+          <figure><div class="ph">Photo 2</div><figcaption>Weekly maintenance</figcaption></figure>
+          <figure><div class="ph">Photo 3</div><figcaption>Hot tub service</figcaption></figure>
+          <figure><div class="ph">Photo 4</div><figcaption>Green pool before and after</figcaption></figure>
+          <figure><div class="ph">Photo 5</div><figcaption>Equipment repair</figcaption></figure>
+          <figure><div class="ph">Photo 6</div><figcaption>Fall closing</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact">
+        <div>
+          <h2>Get in touch</h2>
+          <p class="lead">Spots for next season fill up fast. Reach out for a free quote.</p>
+          <ul class="contact-list">
+            <li><strong>Phone:</strong> <a href="tel:[PHONE-DIGITS]">[PHONE]</a></li>
+            <li><strong>Email:</strong> <a href="mailto:[EMAIL]">[EMAIL]</a></li>
+            <li><strong>Service area:</strong> [SERVICE AREA]</li>
+            <li><strong>Hours:</strong> [HOURS]</li>
+          </ul>
+        </div>
+        <form class="quote-form" action="mailto:[EMAIL]" method="post" enctype="text/plain">
+          <label>Name<input name="name" required></label>
+          <label>Phone or email<input name="contact" required></label>
+          <label>Service needed
+            <select name="service">
+              <option>Pool opening</option>
+              <option>Pool closing</option>
+              <option>Weekly maintenance</option>
+              <option>Spa &amp; hot tub care</option>
+              <option>Repairs</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="4"></textarea></label>
+          <button class="btn" type="submit">Send request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Services Fiz · Pool &amp; spa services in [SERVICE AREA]</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
