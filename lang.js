@@ -85,6 +85,8 @@ function setLang(lang) {
   var btn = document.getElementById("lang-toggle");
   btn.textContent = meta[lang].toggle;
   btn.setAttribute("aria-label", meta[lang].label);
+  var mini = document.getElementById("lang-mini");
+  if (mini) { mini.textContent = meta[lang].toggle; mini.setAttribute("aria-label", meta[lang].label); }
   var dl = document.getElementById("drawer-lang");
   if (dl) dl.textContent = lang === "en" ? "Français" : "English";
   currentLang = lang;
@@ -132,6 +134,8 @@ var deviceLang = (navigator.language || "fr").toLowerCase();
 var currentLang = "fr";
 setLang(saved || (deviceLang.indexOf("en") === 0 ? "en" : "fr"));
 
+var langMini = document.getElementById("lang-mini");
+if (langMini) langMini.addEventListener("click", function () { document.getElementById("lang-toggle").click(); });
 document.getElementById("lang-toggle").addEventListener("click", function () {
   var next = currentLang === "fr" ? "en" : "fr";
   setLang(next);

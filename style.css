@@ -194,3 +194,5 @@ nav a[aria-current=page]{color:var(--blue);box-shadow:inset 0 -2px 0 var(--blue)
 .form-note{margin:0;font-size:.85rem;color:#c9d9ee;line-height:1.5}
 .form-note a{color:#fff}
 .footer-legal{display:inline!important;margin-left:12px;color:#b9cbe2!important}
+.lang-mini{display:none;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 9px;font:700 .78rem Montserrat,sans-serif;color:var(--navy);cursor:pointer}
+@media(max-width:720px){.status-row{justify-content:space-between}.lang-mini{display:inline-block}}
