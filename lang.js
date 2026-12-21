@@ -1,9 +1,9 @@
 // French is the default text in index.html. English is shown when the
 // visitor's device is set to English, or when they press the EN button.
 var EN = {
-  m_now: "Right now", m_book: "Book your 2027 opening", m_services: "Our services", m_more: "More",
+  m_now: "Right now", cta_quote: "Get a free quote", m_services: "Our services", m_more: "More",
   m_photos: "Before and after photos", m_reviews: "Client reviews", m_hours: "7 a.m. to 8 p.m., 7 days a week in season", m_call: "Call",
-  st_area: "Québec City and Lévis", st_book: "Book your opening",
+  st_area: "Québec City and Lévis",
   hero_badge: "2027 season: now booking",
   hero_proof: "100% recommended by our clients",
   p1_t: "Local business", p1: "Serving Québec City and Lévis",
