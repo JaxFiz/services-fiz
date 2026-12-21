@@ -28,7 +28,7 @@ var EN = {
   contact_title: "Get in touch",
   contact_lead: "Spots for next season fill up fast. Ask for your free quote.",
   c_phone: "Phone:", c_email: "Email:", c_area: "Service area:", c_area_val: "Québec City and Lévis",
-  c_hours: "Hours:", c_hours_val: "7 days a week in season (closed in winter)",
+  c_hours: "Hours:", c_hours_val: "7 a.m. to 8 p.m., 7 days a week in season (closed in winter)",
   f_name: "Name", f_contact: "Phone or email", f_service: "Service needed", f_other: "Other",
   f_message: "Message", f_send: "Send request",
   footer: "Pool and spa services in Québec City and Lévis"
