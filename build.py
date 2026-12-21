@@ -2,7 +2,7 @@
 Edit src/partials (header, footer) and src/pages, never the generated HTML."""
 import json, os, re
 
-V = {"css": 17, "lang": 18, "menu": 2, "form": 4}
+V = {"css": 18, "lang": 19, "menu": 2, "form": 4}
 ROOT = os.path.dirname(os.path.abspath(__file__))
 def read(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 
@@ -12,7 +12,7 @@ HEAD = """<!DOCTYPE html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
-  <meta name="description" content="{desc}">
+  <meta name="description" content="{desc}">{robots}
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/images/icon.png">
   <meta property="og:title" content="{title}">
@@ -38,7 +38,7 @@ for name in sorted(os.listdir(os.path.join(ROOT, "src/pages"))):
     scripts = '  <script src="/lang.js?v={lang}"></script>\n  <script src="/menu.js?v={menu}"></script>\n'
     if meta.get("form"):
         scripts += '  <script src="/form.js?v={form}"></script>\n'
-    html = (HEAD.format(css=V["css"], **meta) + h + "\n  <main id=\"top\">\n" + body + "  </main>\n\n"
+    html = (HEAD.format(css=V["css"], robots=("\n  <meta name=\"robots\" content=\"noindex\">" if meta["path"] == "404.html" else ""), **meta) + h + "\n  <main id=\"top\">\n" + body + "  </main>\n\n"
             + footer + scripts.format(**V) + "</body>\n</html>\n")
     out = os.path.join(ROOT, meta["path"])
     os.makedirs(os.path.dirname(out), exist_ok=True)

@@ -38,6 +38,7 @@ var EN = {
   footer: "Pool and spa services in Québec City and Lévis",
   f_nav: "Navigation", f_contact_h: "Contact us", see_services: "All services →", see_work: "See our work", see_reviews: "Read the reviews",
   home_ba_kicker: "Before / after", home_ba_title: "From green water to crystal clear", home_rev_note: "5 reviews, 100% recommended on Facebook",
+  nf_title: "Oops, this page can't be found.", nf_text: "The link may be broken or the page has moved. Here's where to go:", nf_home: "Back to home",
   ask_quote: "Request a quote", cta_title: "Ready for the 2027 season?", cta_text: "Spring spots go fast. Book your opening now."
 };
 var FR = {};
