@@ -23,6 +23,7 @@ var EN = {
   g4: "Balanced water all summer", g5: "On the job", g6: "Bottom cleaning",
   ba_lead: "From green to crystal clear: real results at our clients' homes.",
   g_close: "Pool closed for the winter",
+  gc1: "Closing: water level lowered", gc2: "Ladder removed and stored", gc3: "Equipment winterized and covered",
   before: "Before", after: "After",
   nav_reviews: "Reviews", reviews_title: "What our clients say",
   reviews_lead: "100% recommended on Facebook (reviews in French).", reviews_link: "See all reviews",
