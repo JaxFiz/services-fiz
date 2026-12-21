@@ -216,7 +216,7 @@ nav a[aria-current=page]{color:var(--blue);box-shadow:inset 0 -2px 0 var(--blue)
 .area-note-actions{display:flex;gap:10px;flex-wrap:wrap}
 .btn-ghost-dark{background:transparent;color:var(--navy)!important;border-color:var(--navy)}
 .btn-ghost-dark:hover{background:var(--navy);color:#fff!important}
-@media(max-width:700px){.area-note{flex-direction:column;align-items:flex-start;text-align:left}.area-note-actions{width:100%;flex-direction:column}.area-note-actions .btn{text-align:center;white-space:nowrap}}
+@media(max-width:700px){.area-note{flex-wrap:wrap;gap:10px 12px;padding:14px 16px;border-radius:12px;margin-top:24px}.area-note-icon{width:34px;height:34px}.area-note-icon svg{width:18px;height:18px}.area-note-text strong{font-size:1rem}.area-note-text p{font-size:.92rem;margin-top:2px}.area-note-actions{width:100%;flex-wrap:nowrap;gap:8px}.area-note-actions .btn{flex:1;text-align:center;white-space:nowrap;padding:9px 10px;font-size:.88rem}}
 @media(max-width:900px){.areas{grid-template-columns:1fr}}
 .area-wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
 .area-wrap .areas{grid-template-columns:1fr}
