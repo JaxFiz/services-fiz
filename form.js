@@ -11,6 +11,9 @@
   function t(k) { return T[document.documentElement.lang === "en" ? "en" : "fr"][k]; }
   function show(msg, cls) { status.textContent = msg; status.className = "form-status " + (cls || ""); }
 
+  var pre = new URLSearchParams(location.search).get("service");
+  if (pre !== null && form.elements.service.options[+pre]) form.elements.service.selectedIndex = +pre;
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var f = form.elements;

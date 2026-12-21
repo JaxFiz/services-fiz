@@ -35,7 +35,10 @@ var EN = {
   c_hours: "Hours:", c_hours_val: "7 a.m. to 8 p.m., 7 days a week in season (closed in winter)",
   f_name: "Name", f_phone: "Phone", f_email: "Email", f_pref: "How would you like us to contact you?", f_pref_call: "Call", f_pref_sms: "Text (SMS)", f_pref_email: "Email", f_service: "Service needed", f_other: "Other",
   f_message: "Message", f_send: "Send request",
-  footer: "Pool and spa services in Québec City and Lévis"
+  footer: "Pool and spa services in Québec City and Lévis",
+  f_nav: "Navigation", f_contact_h: "Contact us", see_services: "All services →", see_work: "See our work", see_reviews: "Read the reviews",
+  home_ba_kicker: "Before / after", home_ba_title: "From green water to crystal clear", home_rev_note: "5 reviews, 100% recommended on Facebook",
+  ask_quote: "Request a quote", cta_title: "Ready for the 2027 season?", cta_text: "Spring spots go fast. Book your opening now."
 };
 var FR = {};
 document.querySelectorAll("[data-i18n]").forEach(function (el) {
@@ -43,7 +46,7 @@ document.querySelectorAll("[data-i18n]").forEach(function (el) {
 });
 var meta = {
   fr: { title: document.title, toggle: "EN", label: "Switch to English" },
-  en: { title: "Services Fiz | Pool & Spa Services in Québec City and Lévis", toggle: "FR", label: "Passer au français" }
+  en: { title: document.documentElement.getAttribute("data-title-en") || "Services Fiz | Pool & Spa Services in Québec City and Lévis", toggle: "FR", label: "Passer au français" }
 };
 
 function setLang(lang) {

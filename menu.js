@@ -17,9 +17,6 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
   drawer.querySelectorAll("a[href^='#']").forEach(function (a) {
     a.addEventListener("click", function () {
-      var i = a.getAttribute("data-service");
-      var sel = document.querySelector("#quote-form select[name=service]");
-      if (i !== null && sel) sel.selectedIndex = +i;
       setOpen(false);
     });
   });

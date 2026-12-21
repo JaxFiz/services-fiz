@@ -1,36 +1,38 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-title-en="Services Fiz | Pool & Spa Services in Québec City and Lévis">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Services Fiz | Entretien de piscines et spas à Québec et Lévis</title>
   <meta name="description" content="Services Fiz : ouverture, fermeture et entretien de piscines et spas à Québec et Lévis, 7 jours sur 7.">
-  <link rel="icon" href="favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/images/icon.png">
+  <meta property="og:title" content="Services Fiz | Entretien de piscines et spas à Québec et Lévis">
+  <meta property="og:description" content="Services Fiz : ouverture, fermeture et entretien de piscines et spas à Québec et Lévis, 7 jours sur 7.">
   <meta property="og:image" content="https://servicesfiz.com/images/logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="/style.css?v=17">
 </head>
 <body>
   <header class="site-header">
     <div class="container nav">
       <button type="button" class="menu-btn" id="menu-btn" aria-label="Menu" aria-controls="drawer" aria-expanded="false"><span></span><span></span><span></span></button>
-      <a href="#top" class="logo"><img src="images/logo-header.jpg" alt="Services Fiz, entretien de piscine et spa" height="52"></a>
+      <a href="/" class="logo"><img src="/images/logo-header.jpg" alt="Services Fiz, entretien de piscine et spa" height="52"></a>
       <nav>
-        <a href="#services" data-i18n="nav_services">Services</a>
-        <a href="#gallery" data-i18n="nav_photos">Photos</a>
-        <a href="#avis" data-i18n="nav_reviews">Avis</a>
+        <a href="/services/" data-i18n="nav_services">Services</a>
+        <a href="/realisations/" data-i18n="nav_photos">Photos</a>
+        <a href="/avis/" data-i18n="nav_reviews">Avis</a>
         <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch to English">EN</button>
-        <a href="#contact" class="btn btn-small" data-i18n="nav_quote">Soumission</a>
+        <a href="/soumission/" class="btn btn-small" data-i18n="nav_quote">Soumission</a>
       </nav>
     </div>
     <div class="status-bar">
       <div class="container status-row">
         <span class="status-area">📍 <span data-i18n="st_area">Québec et Lévis</span></span>
         <span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span>
-        <a href="#contact" class="status-book" data-i18n="st_book">Réservez votre ouverture</a>
+        <a href="/soumission/" class="status-book" data-i18n="st_book">Réservez votre ouverture</a>
       </div>
     </div>
   </header>
@@ -38,22 +40,23 @@
   <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
   <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
     <div class="drawer-head">
-      <img src="images/logo-header.jpg" alt="Services Fiz" height="40">
+      <img src="/images/logo-header.jpg" alt="Services Fiz" height="40">
       <button type="button" class="drawer-close" id="drawer-close" aria-label="Fermer">✕</button>
     </div>
     <div class="drawer-body">
       <p class="drawer-label" data-i18n="m_now">En ce moment</p>
-      <a href="#contact" class="drawer-promo promo-book" data-service="0" data-i18n="m_book">Réservez votre ouverture 2027</a>
+      <a href="/soumission/?service=0" class="drawer-promo promo-book" data-i18n="m_book">Réservez votre ouverture 2027</a>
       <div class="drawer-promo promo-status"><span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span></div>
       <p class="drawer-label" data-i18n="m_services">Nos services</p>
-        <a href="#contact" class="drawer-item" data-service="0"><span data-i18n="s1_title">Ouverture de piscine</span><span class="chev">›</span></a>
-        <a href="#contact" class="drawer-item" data-service="1"><span data-i18n="s2_title">Fermeture de piscine</span><span class="chev">›</span></a>
-        <a href="#contact" class="drawer-item" data-service="2"><span data-i18n="s3_title">Entretien hebdomadaire</span><span class="chev">›</span></a>
-        <a href="#contact" class="drawer-item" data-service="3"><span data-i18n="s4_title">Entretien de spa</span><span class="chev">›</span></a>
-        <a href="#contact" class="drawer-item" data-service="4"><span data-i18n="s5_title">Piscine verte</span><span class="chev">›</span></a>
+        <a href="/services/#ouverture" class="drawer-item"><span data-i18n="s1_title">Ouverture de piscine</span><span class="chev">›</span></a>
+        <a href="/services/#fermeture" class="drawer-item"><span data-i18n="s2_title">Fermeture de piscine</span><span class="chev">›</span></a>
+        <a href="/services/#entretien" class="drawer-item"><span data-i18n="s3_title">Entretien hebdomadaire</span><span class="chev">›</span></a>
+        <a href="/services/#spa" class="drawer-item"><span data-i18n="s4_title">Entretien de spa</span><span class="chev">›</span></a>
+        <a href="/services/#piscine-verte" class="drawer-item"><span data-i18n="s5_title">Piscine verte</span><span class="chev">›</span></a>
       <p class="drawer-label" data-i18n="m_more">Plus</p>
-      <a href="#gallery" class="drawer-item"><span data-i18n="m_photos">Photos avant et après</span><span class="chev">›</span></a>
-      <a href="#avis" class="drawer-item"><span data-i18n="m_reviews">Avis de clients</span><span class="chev">›</span></a>
+      <a href="/realisations/" class="drawer-item"><span data-i18n="m_photos">Photos avant et après</span><span class="chev">›</span></a>
+      <a href="/avis/" class="drawer-item"><span data-i18n="m_reviews">Avis de clients</span><span class="chev">›</span></a>
+      <a href="/soumission/" class="drawer-item"><span data-i18n="f_contact_h">Nous joindre</span><span class="chev">›</span></a>
       <ul class="drawer-info">
         <li>📍 <span data-i18n="st_area">Québec et Lévis</span></li>
         <li>🕖 <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span></li>
@@ -62,7 +65,7 @@
       </ul>
       <div class="drawer-actions">
         <a href="tel:+15817105494" class="btn btn-ghost" data-i18n="m_call">Appeler</a>
-        <a href="#contact" class="btn" data-i18n="nav_quote">Soumission</a>
+        <a href="/soumission/" class="btn" data-i18n="nav_quote">Soumission</a>
       </div>
       <a href="https://www.facebook.com/servicesfiz" class="drawer-fb" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
     </div>
@@ -76,141 +79,88 @@
           <h1 data-i18n="hero_title">Des piscines et des spas impeccables, sans tracas.</h1>
           <p data-i18n="hero_text">Ouverture, fermeture et entretien de piscines et spas à Québec et Lévis. Réservez dès maintenant pour la prochaine saison.</p>
           <div class="hero-actions">
-            <a href="#contact" class="btn" data-i18n="hero_cta">Réserver mon ouverture</a>
+            <a href="/soumission/?service=0" class="btn" data-i18n="hero_cta">Réserver mon ouverture</a>
             <a href="tel:+15817105494" class="btn btn-ghost"><span data-i18n="hero_call">Appelez-nous</span> 581-710-5494</a>
           </div>
           <div class="hero-proof"><span class="stars">★★★★★</span> <span data-i18n="hero_proof">Recommandé à 100 % par nos clients</span></div>
         </div>
       </div>
     </section>
-
-    <section class="perks">
-      <div class="container perks-grid">
-        <div class="perk"><span class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><strong data-i18n="p1_t">Entreprise locale</strong><p data-i18n="p1">Au service de Québec et de Lévis</p></div></div>
-        <div class="perk"><span class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><strong data-i18n="p2_t">7 jours sur 7</strong><p data-i18n="p2">Disponibles tout l'été</p></div></div>
-        <div class="perk"><span class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><strong data-i18n="p3_t">Soumission rapide</strong><p data-i18n="p3">Une réponse dans les meilleurs délais</p></div></div>
-      </div>
-    </section>
-
-    <section id="services" class="section">
+    <section class="section">
       <div class="container">
-        <h2 data-i18n="services_title">Nos services</h2>
-        <p class="lead" data-i18n="services_lead">Tout ce dont votre piscine ou votre spa a besoin, de la première baignade à la dernière.</p>
-        <div class="cards">
-          <article class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
-            <h3 data-i18n="s1_title">Ouverture de piscine</h3>
-            <p data-i18n="s1_text">Retrait de la toile, mise en marche de l'équipement, nettoyage et équilibre de l'eau pour vous baigner sans attendre.</p>
-          </article>
-          <article class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 7l14.2 10M4.9 17L19.1 7M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg></div>
-            <h3 data-i18n="s2_title">Fermeture de piscine</h3>
-            <p data-i18n="s2_text">Hivernisation des conduites et de l'équipement, traitement de l'eau et installation de la toile.</p>
-          </article>
-          <article class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.8-2.5L14 9V3"/><path d="M7 15h10"/></svg></div>
-            <h3 data-i18n="s3_title">Entretien hebdomadaire</h3>
-            <p data-i18n="s3_text">Aspiration, écumage, entretien du filtre et analyse de l'eau selon un horaire régulier.</p>
-          </article>
-          <article class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14h18v3a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M8 10c0-2 2-2 2-4M12 10c0-2 2-2 2-4M16 10c0-2 2-2 2-4"/></svg></div>
-            <h3 data-i18n="s4_title">Entretien de spa</h3>
-            <p data-i18n="s4_text">Vidange, nettoyage, changement de filtre et traitement de l'eau pour spas et bains à remous.</p>
-          </article>
-          <article class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s7 7.1 7 12.3a7 7 0 0 1-14 0c0-5.2 7-12.3 7-12.3z"/></svg></div>
-            <h3 data-i18n="s5_title">Piscine verte</h3>
-            <p data-i18n="s5_text">Traitement des algues pour redonner une eau claire à une piscine négligée.</p>
-          </article>
+        <div class="section-top">
+          <h2 data-i18n="services_title">Nos services</h2>
+          <a href="/services/" class="more-link" data-i18n="see_services">Tous les services →</a>
+        </div>
+        <div class="tiles">
+          <a class="tile" href="/services/#ouverture"><img src="/images/g1.jpg" alt="Piscine hors terre à l'eau claire au printemps" loading="lazy"><span class="tile-body"><span class="tile-title" data-i18n="s1_title">Ouverture de piscine</span><span class="tile-arrow" aria-hidden="true">→</span></span></a>
+          <a class="tile" href="/services/#fermeture"><img src="/images/close1.jpg" alt="Piscine fermée pour l'hiver" loading="lazy"><span class="tile-body"><span class="tile-title" data-i18n="s2_title">Fermeture de piscine</span><span class="tile-arrow" aria-hidden="true">→</span></span></a>
+          <a class="tile" href="/services/#entretien"><img src="/images/g4.jpg" alt="Piscine à l'eau bleue et claire" loading="lazy"><span class="tile-body"><span class="tile-title" data-i18n="s3_title">Entretien hebdomadaire</span><span class="tile-arrow" aria-hidden="true">→</span></span></a>
+          <a class="tile tile-plain" href="/services/#spa"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14h18v3a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M8 10c0-2 2-2 2-4M12 10c0-2 2-2 2-4M16 10c0-2 2-2 2-4"/></svg></span><span class="tile-body"><span class="tile-title" data-i18n="s4_title">Entretien de spa</span><span class="tile-arrow" aria-hidden="true">→</span></span></a>
+          <a class="tile" href="/services/#piscine-verte"><img src="/images/ba1-avant.jpg" alt="Piscine verte avant le traitement" loading="lazy"><span class="tile-body"><span class="tile-title" data-i18n="s5_title">Piscine verte</span><span class="tile-arrow" aria-hidden="true">→</span></span></a>
         </div>
       </div>
     </section>
 
-    <section id="gallery" class="section section-alt">
-      <div class="container">
-        <h2 data-i18n="gallery_title">Nos réalisations</h2>
-        <p class="lead" data-i18n="ba_lead">D'une piscine verte à une eau cristalline : de vrais résultats chez nos clients.</p>
-        <div class="ba-grid">
-          <figure class="ba"><div class="ba-pair"><div><img src="images/ba1-avant.jpg" alt="Piscine verte avant le traitement" loading="lazy"><span class="tag" data-i18n="before">Avant</span></div><div><img src="images/ba1-apres.jpg" alt="Même piscine, eau claire après le traitement" loading="lazy"><span class="tag tag-after" data-i18n="after">Après</span></div></div></figure>
-          <figure class="ba"><div class="ba-pair"><div><img src="images/ba3-avant.jpg" alt="Fond de piscine couvert d'algues avant le nettoyage" loading="lazy"><span class="tag" data-i18n="before">Avant</span></div><div><img src="images/ba3-apres.jpg" alt="Même piscine, eau bleue après le nettoyage" loading="lazy"><span class="tag tag-after" data-i18n="after">Après</span></div></div></figure>
-          <figure class="ba"><div class="ba-pair"><div><img src="images/ba4-avant.jpg?v=2" alt="Piscine verte avant le traitement" loading="lazy"><span class="tag" data-i18n="before">Avant</span></div><div><img src="images/ba4-apres.jpg" alt="Même piscine, eau claire après le traitement" loading="lazy"><span class="tag tag-after" data-i18n="after">Après</span></div></div></figure>
-        </div>
-        <div class="gallery">
-          <figure><img src="images/g5.jpg" alt="Services Fiz au travail, nettoyage d'une piscine" loading="lazy"><figcaption data-i18n="g5">Sur le terrain</figcaption></figure>
-          <figure><img src="images/g1.jpg" alt="Piscine hors terre à l'eau claire" loading="lazy"><figcaption data-i18n="g1">Ouverture printanière</figcaption></figure>
-          <figure><img src="images/g4.jpg" alt="Piscine à l'eau bleue et claire" loading="lazy"><figcaption data-i18n="g2">Entretien hebdomadaire</figcaption></figure>
-          <figure><img src="images/g2.jpg" alt="Piscine hors terre prête pour la baignade" loading="lazy"><figcaption data-i18n="g_close">Piscine fermée pour l'hiver</figcaption></figure>
-          <figure><img src="images/g3.jpg" alt="Piscine nettoyée à l'aspirateur" loading="lazy"><figcaption data-i18n="g6">Nettoyage du fond</figcaption></figure>
-          <figure><img src="images/close1.jpg" alt="Piscine hors terre fermée, niveau d'eau abaissé pour l'hiver" loading="lazy"><figcaption data-i18n="gc1">Fermeture : niveau d'eau abaissé</figcaption></figure>
-          <figure><img src="images/close3.jpg" alt="Filtreur et pompe hivernisés sous housses" loading="lazy"><figcaption data-i18n="gc3">Équipement hivernisé et protégé</figcaption></figure>
-          <figure><img src="images/close2.jpg" alt="Échelle de piscine retirée et rangée sur le patio" loading="lazy"><figcaption data-i18n="gc2">Échelle retirée et rangée</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="avis" class="section">
-      <div class="container">
-        <h2 data-i18n="reviews_title">Ce que disent nos clients</h2>
-        <p class="lead"><span data-i18n="reviews_lead">100 % de recommandations sur Facebook.</span> <a href="https://www.facebook.com/servicesfiz/reviews" target="_blank" rel="noopener" data-i18n="reviews_link">Voir tous les avis</a></p>
-        <div class="reviews">
-          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Je n'ai jamais vu quelqu'un avoir autant de passion, être dévoué et bien faire son travail. Très respectueux. J'ai fait affaire avec Jacob cette année pour ouvrir et fermer ma piscine et une chose est sûre, je ferai toujours affaire avec lui à l'avenir. »</blockquote><figcaption>— Félix L.</figcaption></figure>
-          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« J'ai utilisé leurs services pour l'ouverture et la fermeture de ma piscine, ainsi que pour son entretien tout au long de l'été, et elle a toujours été propre et impeccable. […] Ces jeunes hommes sont professionnels, respectueux et très travaillants. Je recommande sans hésitation! »</blockquote><figcaption>— Laura E.</figcaption></figure>
-          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Excellent service! Ponctuel et efficace. »</blockquote><figcaption>— Charles A.</figcaption></figure>
-          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Excellent service! Minutieux et très efficace! »</blockquote><figcaption>— Tracey-Lee B.</figcaption></figure>
-          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Super professionnels et efficaces! Je recommande. »</blockquote><figcaption>— Rgoaygnon A.</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container contact">
+    <section class="section section-alt">
+      <div class="container split">
+        <figure class="ba"><div class="ba-pair"><div><img src="/images/ba1-avant.jpg" alt="Piscine verte avant le traitement" loading="lazy"><span class="tag" data-i18n="before">Avant</span></div><div><img src="/images/ba1-apres.jpg" alt="Même piscine, eau claire après le traitement" loading="lazy"><span class="tag tag-after" data-i18n="after">Après</span></div></div></figure>
         <div>
-          <h2 data-i18n="contact_title">Contactez-nous</h2>
-          <p class="lead" data-i18n="contact_lead">Les places pour la prochaine saison partent vite. Demandez votre soumission gratuite.</p>
-          <ul class="contact-list">
-            <li><strong data-i18n="c_phone">Téléphone :</strong> <a href="tel:+15817105494">581-710-5494</a></li>
-            <li><strong data-i18n="c_email">Courriel :</strong> <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a></li>
-            <li><strong>Facebook :</strong> <a href="https://www.facebook.com/servicesfiz" target="_blank" rel="noopener">Services Fiz</a></li>
-            <li><strong data-i18n="c_area">Secteur desservi :</strong> <span data-i18n="c_area_val">Québec et Lévis</span></li>
-            <li><strong data-i18n="c_hours">Heures :</strong> <span data-i18n="c_hours_val">7 h à 20 h, 7 jours sur 7 en saison (fermé l'hiver)</span></li>
-          </ul>
+          <span class="kicker" data-i18n="home_ba_kicker">Avant / après</span>
+          <h2 data-i18n="home_ba_title">D'une eau verte à une eau cristalline</h2>
+          <p class="lead" data-i18n="ba_lead">D'une piscine verte à une eau cristalline : de vrais résultats chez nos clients.</p>
+          <a href="/realisations/" class="btn" data-i18n="see_work">Voir nos réalisations</a>
         </div>
-        <form class="quote-form" id="quote-form" action="mailto:info@servicesfiz.com" method="post" enctype="text/plain" novalidate>
-          <label><span data-i18n="f_name">Nom</span><input name="name" autocomplete="name" required></label>
-          <div class="form-row">
-            <label><span data-i18n="f_phone">Téléphone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
-            <label><span data-i18n="f_email">Courriel</span><input name="email" type="email" autocomplete="email"></label>
-          </div>
-          <fieldset class="pref">
-            <legend data-i18n="f_pref">Comment préférez-vous être contacté?</legend>
-            <label><input type="radio" name="pref" value="call" checked> <span data-i18n="f_pref_call">Appel</span></label>
-            <label><input type="radio" name="pref" value="sms"> <span data-i18n="f_pref_sms">Texto (SMS)</span></label>
-            <label><input type="radio" name="pref" value="email"> <span data-i18n="f_pref_email">Courriel</span></label>
-          </fieldset>
-          <label><span data-i18n="f_service">Service souhaité</span>
-            <select name="service">
-              <option value="Ouverture de piscine" data-i18n="s1_title">Ouverture de piscine</option>
-              <option value="Fermeture de piscine" data-i18n="s2_title">Fermeture de piscine</option>
-              <option value="Entretien hebdomadaire" data-i18n="s3_title">Entretien hebdomadaire</option>
-              <option value="Entretien de spa" data-i18n="s4_title">Entretien de spa</option>
-              <option value="Piscine verte" data-i18n="s5_title">Piscine verte</option>
-              <option value="Autre" data-i18n="f_other">Autre</option>
-            </select>
-          </label>
-          <label><span data-i18n="f_message">Message</span><textarea name="message" rows="4"></textarea></label>
-          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn" type="submit" data-i18n="f_send">Envoyer la demande</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container quote-highlight">
+        <div class="stars big" aria-label="5 étoiles">★★★★★</div>
+        <blockquote>« Je n'ai jamais vu quelqu'un avoir autant de passion, être dévoué et bien faire son travail. Très respectueux. »</blockquote>
+        <p class="quote-by">— Félix L. · <span data-i18n="home_rev_note">5 avis, 100 % recommandé sur Facebook</span></p>
+        <a href="/avis/" class="btn btn-ghost" data-i18n="see_reviews">Lire les avis</a>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2 data-i18n="cta_title">Prêt pour la saison 2027?</h2>
+          <p data-i18n="cta_text">Les places partent vite au printemps. Réservez votre ouverture dès maintenant.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="/soumission/" class="btn btn-light" data-i18n="nav_quote">Soumission</a>
+          <a href="tel:+15817105494" class="btn btn-outline-light">581-710-5494</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">© <span id="year"></span> Services Fiz · <span data-i18n="footer">Entretien de piscines et spas à Québec et Lévis</span></div>
+    <div class="container footer-grid">
+      <div>
+        <img src="/images/logo.jpg" alt="Services Fiz" class="footer-logo" height="64">
+        <p data-i18n="footer">Entretien de piscines et spas à Québec et Lévis</p>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="f_nav">Navigation</p>
+        <a href="/services/" data-i18n="nav_services">Services</a>
+        <a href="/realisations/" data-i18n="nav_photos">Photos</a>
+        <a href="/avis/" data-i18n="nav_reviews">Avis</a>
+        <a href="/soumission/" data-i18n="nav_quote">Soumission</a>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="f_contact_h">Nous joindre</p>
+        <a href="tel:+15817105494">581-710-5494</a>
+        <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a>
+        <a href="https://www.facebook.com/servicesfiz" target="_blank" rel="noopener">Facebook</a>
+        <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span>
+      </div>
+    </div>
+    <div class="container footer-copy">© <span id="year"></span> Services Fiz</div>
   </footer>
-  <script src="lang.js?v=17"></script>
-  <script src="form.js?v=3"></script>
-  <script src="menu.js?v=1"></script>
+  <script src="/lang.js?v=18"></script>
+  <script src="/menu.js?v=2"></script>
 </body>
 </html>

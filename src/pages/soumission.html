@@ -1,0 +1,43 @@
+<!--{"path": "soumission/index.html", "title": "Soumission gratuite | Services Fiz", "en": "Free quote | Services Fiz", "desc": "Demandez votre soumission gratuite pour l'ouverture, la fermeture ou l'entretien de votre piscine ou spa.", "nav": "soumission", "form": true}-->
+    <section class="section">
+      <div class="container contact">
+        <div>
+          <h1 data-i18n="contact_title">Contactez-nous</h1>
+          <p class="lead" data-i18n="contact_lead">Les places pour la prochaine saison partent vite. Demandez votre soumission gratuite.</p>
+          <ul class="contact-list">
+            <li><strong data-i18n="c_phone">Téléphone :</strong> <a href="tel:+15817105494">581-710-5494</a></li>
+            <li><strong data-i18n="c_email">Courriel :</strong> <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a></li>
+            <li><strong>Facebook :</strong> <a href="https://www.facebook.com/servicesfiz" target="_blank" rel="noopener">Services Fiz</a></li>
+            <li><strong data-i18n="c_area">Secteur desservi :</strong> <span data-i18n="c_area_val">Québec et Lévis</span></li>
+            <li><strong data-i18n="c_hours">Heures :</strong> <span data-i18n="c_hours_val">7 h à 20 h, 7 jours sur 7 en saison (fermé l'hiver)</span></li>
+          </ul>
+        </div>
+        <form class="quote-form" id="quote-form" action="mailto:info@servicesfiz.com" method="post" enctype="text/plain" novalidate>
+          <label><span data-i18n="f_name">Nom</span><input name="name" autocomplete="name" required></label>
+          <div class="form-row">
+            <label><span data-i18n="f_phone">Téléphone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+            <label><span data-i18n="f_email">Courriel</span><input name="email" type="email" autocomplete="email"></label>
+          </div>
+          <fieldset class="pref">
+            <legend data-i18n="f_pref">Comment préférez-vous être contacté?</legend>
+            <label><input type="radio" name="pref" value="call" checked> <span data-i18n="f_pref_call">Appel</span></label>
+            <label><input type="radio" name="pref" value="sms"> <span data-i18n="f_pref_sms">Texto (SMS)</span></label>
+            <label><input type="radio" name="pref" value="email"> <span data-i18n="f_pref_email">Courriel</span></label>
+          </fieldset>
+          <label><span data-i18n="f_service">Service souhaité</span>
+            <select name="service">
+              <option value="Ouverture de piscine" data-i18n="s1_title">Ouverture de piscine</option>
+              <option value="Fermeture de piscine" data-i18n="s2_title">Fermeture de piscine</option>
+              <option value="Entretien hebdomadaire" data-i18n="s3_title">Entretien hebdomadaire</option>
+              <option value="Entretien de spa" data-i18n="s4_title">Entretien de spa</option>
+              <option value="Piscine verte" data-i18n="s5_title">Piscine verte</option>
+              <option value="Autre" data-i18n="f_other">Autre</option>
+            </select>
+          </label>
+          <label><span data-i18n="f_message">Message</span><textarea name="message" rows="4"></textarea></label>
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" type="submit" data-i18n="f_send">Envoyer la demande</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>

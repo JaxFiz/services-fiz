@@ -126,3 +126,59 @@ body.drawer-on{overflow:hidden}
 .pref label:has(input:checked){background:#fff;color:var(--navy);border-color:#fff}
 .pref input{accent-color:var(--blue);margin:0}
 @media(max-width:720px){.form-row{grid-template-columns:1fr}}
+/* Multi-page layout */
+nav a[aria-current=page]{color:var(--blue);box-shadow:inset 0 -2px 0 var(--blue)}
+.page-head{background:linear-gradient(120deg,var(--navy),#123f7a);color:#fff;padding:64px 0 56px}
+.page-head h1{margin:0 0 10px;font-size:clamp(2rem,4vw,2.8rem);font-weight:800;letter-spacing:-.5px;color:#fff}
+.page-head p{margin:0;max-width:640px;color:#d3e2f4;font-size:1.1rem}
+.section-top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.section-top h2{margin:0}
+.more-link{font-weight:700;text-decoration:none;font-family:Montserrat,sans-serif}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.tile{position:relative;display:block;border-radius:16px;overflow:hidden;aspect-ratio:3/4;text-decoration:none;background:var(--ice)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.tile:hover img{transform:scale(1.05)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,31,64,0) 45%,rgba(8,31,64,.85) 100%)}
+.tile-plain{background:linear-gradient(160deg,var(--sky),var(--navy))}
+.tile-icon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.9)}
+.tile-icon svg{width:38%;height:auto}
+.tile-body{position:absolute;left:0;right:0;bottom:0;z-index:1;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:16px}
+.tile-title{color:#fff;font:700 1.05rem/1.25 Montserrat,sans-serif}
+.tile-arrow{flex:none;width:34px;height:34px;border-radius:50%;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:700;transition:transform .2s}
+.tile:hover .tile-arrow{transform:translateX(3px)}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.split .lead{margin-bottom:26px}
+.kicker{display:inline-block;font:700 .8rem Montserrat,sans-serif;letter-spacing:.8px;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.quote-highlight{text-align:center;max-width:820px}
+.stars.big{font-size:1.5rem;color:#f5b301;letter-spacing:3px}
+.quote-highlight blockquote{margin:18px 0 14px;font:600 clamp(1.25rem,2.4vw,1.7rem)/1.45 Montserrat,sans-serif;color:var(--navy)}
+.quote-by{color:var(--muted);margin:0 0 26px}
+.cta-band{background:var(--blue);color:#fff;padding:56px 0}
+.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.cta-band h2{color:#fff;margin:0 0 6px}
+.cta-band p{margin:0;color:#dbe9f8;font-size:1.05rem}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-light{background:#fff;color:var(--navy)!important;border-color:#fff}
+.btn-light:hover{background:var(--ice);border-color:var(--ice)}
+.btn-outline-light{background:transparent;border-color:rgba(255,255,255,.7)}
+.btn-outline-light:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.svc-list{display:grid;gap:64px}
+.svc-row{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;scroll-margin-top:130px}
+.svc-row:nth-child(even) .svc-media{order:2}
+.svc-media img,.svc-plain{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;display:block}
+.svc-plain{background:linear-gradient(160deg,var(--sky),var(--navy));display:flex;align-items:center;justify-content:center;color:#fff}
+.svc-plain svg{width:30%;height:auto}
+.svc-text h2{margin:16px 0 10px}
+.svc-text p{color:var(--muted);font-size:1.08rem;margin:0 0 24px}
+.fb-link{margin:0 0 24px;font-weight:600}
+.site-footer{text-align:left;padding:48px 0 24px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.footer-grid a,.footer-grid span{display:block;color:#dbe9f8;text-decoration:none;margin-bottom:8px}
+.footer-grid a:hover{color:#fff}
+.footer-h{font:700 .85rem Montserrat,sans-serif;letter-spacing:.8px;text-transform:uppercase;color:#fff;margin:0 0 12px}
+.footer-logo{border-radius:12px;display:block;margin-bottom:12px}
+.footer-copy{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;font-size:.85rem}
+@media(max-width:1000px){.tiles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.split,.svc-row{grid-template-columns:1fr;gap:24px}.svc-row:nth-child(even) .svc-media{order:0}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 6px;gap:12px}.tile{flex:0 0 62%;scroll-snap-align:start}.page-head{padding:40px 0 36px}.svc-list{gap:48px}.cta-actions .btn{flex:1 1 auto;text-align:center}.footer-grid{grid-template-columns:1fr}}
+.footer-logo{width:auto;height:64px}

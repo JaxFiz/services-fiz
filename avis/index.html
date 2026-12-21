@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr" data-title-en="Client reviews | Services Fiz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avis de clients | Services Fiz</title>
+  <meta name="description" content="Ce que nos clients disent de Services Fiz, recommandé à 100 % sur Facebook.">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/images/icon.png">
+  <meta property="og:title" content="Avis de clients | Services Fiz">
+  <meta property="og:description" content="Ce que nos clients disent de Services Fiz, recommandé à 100 % sur Facebook.">
+  <meta property="og:image" content="https://servicesfiz.com/images/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=17">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Menu" aria-controls="drawer" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a href="/" class="logo"><img src="/images/logo-header.jpg" alt="Services Fiz, entretien de piscine et spa" height="52"></a>
+      <nav>
+        <a href="/services/" data-i18n="nav_services">Services</a>
+        <a href="/realisations/" data-i18n="nav_photos">Photos</a>
+        <a href="/avis/" aria-current="page" data-i18n="nav_reviews">Avis</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch to English">EN</button>
+        <a href="/soumission/" class="btn btn-small" data-i18n="nav_quote">Soumission</a>
+      </nav>
+    </div>
+    <div class="status-bar">
+      <div class="container status-row">
+        <span class="status-area">📍 <span data-i18n="st_area">Québec et Lévis</span></span>
+        <span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span>
+        <a href="/soumission/" class="status-book" data-i18n="st_book">Réservez votre ouverture</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+    <div class="drawer-head">
+      <img src="/images/logo-header.jpg" alt="Services Fiz" height="40">
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Fermer">✕</button>
+    </div>
+    <div class="drawer-body">
+      <p class="drawer-label" data-i18n="m_now">En ce moment</p>
+      <a href="/soumission/?service=0" class="drawer-promo promo-book" data-i18n="m_book">Réservez votre ouverture 2027</a>
+      <div class="drawer-promo promo-status"><span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span></div>
+      <p class="drawer-label" data-i18n="m_services">Nos services</p>
+        <a href="/services/#ouverture" class="drawer-item"><span data-i18n="s1_title">Ouverture de piscine</span><span class="chev">›</span></a>
+        <a href="/services/#fermeture" class="drawer-item"><span data-i18n="s2_title">Fermeture de piscine</span><span class="chev">›</span></a>
+        <a href="/services/#entretien" class="drawer-item"><span data-i18n="s3_title">Entretien hebdomadaire</span><span class="chev">›</span></a>
+        <a href="/services/#spa" class="drawer-item"><span data-i18n="s4_title">Entretien de spa</span><span class="chev">›</span></a>
+        <a href="/services/#piscine-verte" class="drawer-item"><span data-i18n="s5_title">Piscine verte</span><span class="chev">›</span></a>
+      <p class="drawer-label" data-i18n="m_more">Plus</p>
+      <a href="/realisations/" class="drawer-item"><span data-i18n="m_photos">Photos avant et après</span><span class="chev">›</span></a>
+      <a href="/avis/" class="drawer-item"><span data-i18n="m_reviews">Avis de clients</span><span class="chev">›</span></a>
+      <a href="/soumission/" class="drawer-item"><span data-i18n="f_contact_h">Nous joindre</span><span class="chev">›</span></a>
+      <ul class="drawer-info">
+        <li>📍 <span data-i18n="st_area">Québec et Lévis</span></li>
+        <li>🕖 <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span></li>
+        <li>✉️ <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a></li>
+        <li>🌐 <button type="button" class="drawer-lang" id="drawer-lang">English</button></li>
+      </ul>
+      <div class="drawer-actions">
+        <a href="tel:+15817105494" class="btn btn-ghost" data-i18n="m_call">Appeler</a>
+        <a href="/soumission/" class="btn" data-i18n="nav_quote">Soumission</a>
+      </div>
+      <a href="https://www.facebook.com/servicesfiz" class="drawer-fb" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
+    </div>
+  </aside>
+
+  <main id="top">
+    <section class="page-head">
+      <div class="container">
+        <h1 data-i18n="reviews_title">Ce que disent nos clients</h1>
+        <p data-i18n="reviews_lead">100 % de recommandations sur Facebook.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <p class="fb-link"><a href="https://www.facebook.com/servicesfiz/reviews" target="_blank" rel="noopener" data-i18n="reviews_link">Voir tous les avis sur Facebook</a></p>
+        <div class="reviews">
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Je n'ai jamais vu quelqu'un avoir autant de passion, être dévoué et bien faire son travail. Très respectueux. J'ai fait affaire avec Jacob cette année pour ouvrir et fermer ma piscine et une chose est sûre, je ferai toujours affaire avec lui à l'avenir. »</blockquote><figcaption>— Félix L.</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« J'ai utilisé leurs services pour l'ouverture et la fermeture de ma piscine, ainsi que pour son entretien tout au long de l'été, et elle a toujours été propre et impeccable. […] Ces jeunes hommes sont professionnels, respectueux et très travaillants. Je recommande sans hésitation! »</blockquote><figcaption>— Laura E.</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Excellent service! Ponctuel et efficace. »</blockquote><figcaption>— Charles A.</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Excellent service! Minutieux et très efficace! »</blockquote><figcaption>— Tracey-Lee B.</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Super professionnels et efficaces! Je recommande. »</blockquote><figcaption>— Rgoaygnon A.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2 data-i18n="cta_title">Prêt pour la saison 2027?</h2>
+          <p data-i18n="cta_text">Les places partent vite au printemps. Réservez votre ouverture dès maintenant.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="/soumission/" class="btn btn-light" data-i18n="nav_quote">Soumission</a>
+          <a href="tel:+15817105494" class="btn btn-outline-light">581-710-5494</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="/images/logo.jpg" alt="Services Fiz" class="footer-logo" height="64">
+        <p data-i18n="footer">Entretien de piscines et spas à Québec et Lévis</p>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="f_nav">Navigation</p>
+        <a href="/services/" data-i18n="nav_services">Services</a>
+        <a href="/realisations/" data-i18n="nav_photos">Photos</a>
+        <a href="/avis/" data-i18n="nav_reviews">Avis</a>
+        <a href="/soumission/" data-i18n="nav_quote">Soumission</a>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="f_contact_h">Nous joindre</p>
+        <a href="tel:+15817105494">581-710-5494</a>
+        <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a>
+        <a href="https://www.facebook.com/servicesfiz" target="_blank" rel="noopener">Facebook</a>
+        <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span>
+      </div>
+    </div>
+    <div class="container footer-copy">© <span id="year"></span> Services Fiz</div>
+  </footer>
+  <script src="/lang.js?v=18"></script>
+  <script src="/menu.js?v=2"></script>
+</body>
+</html>
