@@ -1,8 +1,9 @@
 // French is the default text in index.html. English is shown when the
 // visitor's device is set to English, or when they press the EN button.
 var EN = {
-  banner: "❄️ Closed for the winter. Book your pool opening for summer now!",
-  hero_badge: "☀️ 2027 season: now booking",
+  banner: "Closed for the winter. Book your pool opening for summer now!",
+  hero_badge: "2027 season: now booking",
+  hero_proof: "100% recommended by our clients",
   p1_t: "Local business", p1: "Serving Québec City and Lévis",
   p2_t: "7 days a week", p2: "Available all summer long",
   p3_t: "Fast quotes", p3: "We get back to you quickly",
