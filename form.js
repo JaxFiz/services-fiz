@@ -5,8 +5,8 @@
   var status = document.getElementById("form-status");
   var btn = form.querySelector("button[type=submit]");
   var T = {
-    fr: { sending: "Envoi en cours…", ok: "Merci! Votre demande est envoyée. Nous vous répondons rapidement.", missing: "Veuillez indiquer votre nom et un téléphone ou courriel.", err: "Oups, l'envoi n'a pas fonctionné. Appelez-nous au 581-710-5494 ou écrivez à info@servicesfiz.com." },
-    en: { sending: "Sending…", ok: "Thanks! Your request was sent. We'll get back to you quickly.", missing: "Please enter your name and a phone number or email.", err: "Sorry, sending failed. Call us at 581-710-5494 or email info@servicesfiz.com." }
+    fr: { sending: "Envoi en cours…", ok: "Merci! Votre demande est bien envoyée. Quelqu'un vous contactera d'ici 24 heures, mais nous répondons habituellement en moins d'une heure.", missing: "Veuillez indiquer votre nom et un téléphone ou un courriel.", needPhone: "Ajoutez votre numéro de téléphone pour qu'on puisse vous appeler ou texter.", needEmail: "Ajoutez votre courriel pour qu'on puisse vous écrire.", err: "Oups, l'envoi n'a pas fonctionné. Appelez-nous au 581-710-5494 ou écrivez à info@servicesfiz.com." },
+    en: { sending: "Sending…", ok: "Thanks! Your request was sent. Someone will contact you within 24 hours, but we usually reply in under an hour.", missing: "Please enter your name and a phone number or email.", needPhone: "Please add your phone number so we can call or text you.", needEmail: "Please add your email so we can write to you.", err: "Sorry, sending failed. Call us at 581-710-5494 or email info@servicesfiz.com." }
   };
   function t(k) { return T[document.documentElement.lang === "en" ? "en" : "fr"][k]; }
   function show(msg, cls) { status.textContent = msg; status.className = "form-status " + (cls || ""); }
@@ -14,19 +14,22 @@
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var f = form.elements;
-    if (!f.name.value.trim() || !f.contact.value.trim()) return show(t("missing"), "err");
+    if (!f.name.value.trim() || (!f.phone.value.trim() && !f.email.value.trim())) return show(t("missing"), "err");
     if (ENDPOINT.indexOf("http") !== 0) {
       location.href = "mailto:info@servicesfiz.com?subject=" + encodeURIComponent("Soumission - " + f.name.value) +
-        "&body=" + encodeURIComponent([f.name.value, f.contact.value, f.service.value, f.message.value].join("\n"));
+        "&body=" + encodeURIComponent([f.name.value, f.phone.value, f.email.value, f.pref.value, f.service.value, f.message.value].join("\n"));
       return;
     }
+    if (f.pref.value === "email" && !f.email.value.trim()) return show(t("needEmail"), "err");
+    if (f.pref.value !== "email" && !f.phone.value.trim()) return show(t("needPhone"), "err");
     btn.disabled = true;
     show(t("sending"));
     fetch(ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        name: f.name.value, contact: f.contact.value, service: f.service.value,
+        name: f.name.value, phone: f.phone.value, email: f.email.value,
+        contact_preference: f.pref.value, service: f.service.value,
         message: f.message.value, website: f.website.value,
         language: document.documentElement.lang
       })
