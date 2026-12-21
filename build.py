@@ -17,6 +17,7 @@ HEAD = """<!DOCTYPE html>
   <link rel="apple-touch-icon" href="/images/icon.png">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
+  <link rel="canonical" href="https://servicesfiz.com/{canon}">
   <meta property="og:image" content="https://servicesfiz.com/images/logo.jpg">
   <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css?v={css}">
@@ -36,7 +37,7 @@ for name in sorted(os.listdir(os.path.join(ROOT, "src/pages"))):
     scripts = '  <script src="/lang.js?v={lang}"></script>\n  <script src="/menu.js?v={menu}"></script>\n'
     if meta.get("form"):
         scripts += '  <script src="/form.js?v={form}"></script>\n'
-    html = (HEAD.format(css=V["css"], robots=("\n  <meta name=\"robots\" content=\"noindex\">" if meta["path"] == "404.html" else ""), **meta) + h + "\n  <main id=\"top\">\n" + body + "  </main>\n\n"
+    html = (HEAD.format(css=V["css"], canon=("" if meta["path"] == "index.html" else meta["path"].replace("index.html", "")), robots=("\n  <meta name=\"robots\" content=\"noindex\">" if meta["path"] == "404.html" else ""), **meta) + h + "\n  <main id=\"top\">\n" + body + "  </main>\n\n"
             + footer + scripts.format(**V) + "</body>\n</html>\n")
     out = os.path.join(ROOT, meta["path"])
     os.makedirs(os.path.dirname(out), exist_ok=True)
