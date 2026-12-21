@@ -39,6 +39,8 @@ for name in sorted(os.listdir(os.path.join(ROOT, "src/pages"))):
         scripts += '  <script src="/form.js?v={form}"></script>\n'
     html = (HEAD.format(css=V["css"], canon=("" if meta["path"] == "index.html" else meta["path"].replace("index.html", "")), robots=("\n  <meta name=\"robots\" content=\"noindex\">" if meta["path"] == "404.html" else ""), **meta) + h + "\n  <main id=\"top\">\n" + body + "  </main>\n\n"
             + footer + scripts.format(**V) + "</body>\n</html>\n")
+    if meta["path"] == "404.html":
+        html = html.replace('  <link rel="canonical" href="https://servicesfiz.com/404.html">\n', "")
     out = os.path.join(ROOT, meta["path"])
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(html)
