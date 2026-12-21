@@ -5,16 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Services Fiz | Entretien de piscines et spas à Québec et Lévis</title>
   <meta name="description" content="Services Fiz : ouverture, fermeture et entretien de piscines et spas à Québec et Lévis, 7 jours sur 7.">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <meta property="og:image" content="https://servicesfiz.com/images/logo.jpg">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <div class="season-banner" data-i18n="banner">❄️ Fermé pour l'hiver. Réservez dès maintenant votre ouverture de piscine pour l'été!</div>
   <header class="site-header">
     <div class="container nav">
-      <a href="#top" class="logo">Services <span>Fiz</span></a>
+      <a href="#top" class="logo"><img src="images/logo-header.jpg" alt="Services Fiz, entretien de piscine et spa" height="52"></a>
       <nav>
         <a href="#services" data-i18n="nav_services">Services</a>
         <a href="#gallery" data-i18n="nav_photos">Photos</a>
+        <a href="#avis" data-i18n="nav_reviews">Avis</a>
         <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch to English">EN</button>
         <a href="#contact" class="btn btn-small" data-i18n="nav_quote">Soumission</a>
       </nav>
@@ -99,6 +103,20 @@
       </div>
     </section>
 
+    <section id="avis" class="section">
+      <div class="container">
+        <h2 data-i18n="reviews_title">Ce que disent nos clients</h2>
+        <p class="lead"><span data-i18n="reviews_lead">100 % de recommandations sur Facebook.</span> <a href="https://www.facebook.com/servicesfiz/reviews" target="_blank" rel="noopener" data-i18n="reviews_link">Voir tous les avis</a></p>
+        <div class="reviews">
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Je n'ai jamais vu quelqu'un avoir autant de passion, être dévoué et bien faire son travail. Très respectueux. J'ai fait affaire avec Jacob cette année pour ouvrir et fermer ma piscine et une chose est sûre, je ferai toujours affaire avec lui à l'avenir. »</blockquote><figcaption>— Félix L.</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« J'ai utilisé leurs services pour l'ouverture et la fermeture de ma piscine, ainsi que pour son entretien tout au long de l'été, et elle a toujours été propre et impeccable. […] Ces jeunes hommes sont professionnels, respectueux et très travaillants. Je recommande sans hésitation! »</blockquote><figcaption>— Laura E.</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Excellent service! Ponctuel et efficace. »</blockquote><figcaption>— Charles A.</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Excellent service! Minutieux et très efficace! »</blockquote><figcaption>— Tracey-Lee B.</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="Recommandé">★★★★★</div><blockquote>« Super professionnels et efficaces! Je recommande. »</blockquote><figcaption>— Client sur Facebook</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
     <section id="contact" class="section">
       <div class="container contact">
         <div>
@@ -107,6 +125,7 @@
           <ul class="contact-list">
             <li><strong data-i18n="c_phone">Téléphone :</strong> <a href="tel:+15817105494">581-710-5494</a></li>
             <li><strong data-i18n="c_email">Courriel :</strong> <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a></li>
+            <li><strong>Facebook :</strong> <a href="https://www.facebook.com/servicesfiz" target="_blank" rel="noopener">Services Fiz</a></li>
             <li><strong data-i18n="c_area">Secteur desservi :</strong> <span data-i18n="c_area_val">Québec et Lévis</span></li>
             <li><strong data-i18n="c_hours">Heures :</strong> <span data-i18n="c_hours_val">7 jours sur 7 en saison (fermé l'hiver)</span></li>
           </ul>
@@ -134,6 +153,6 @@
   <footer class="site-footer">
     <div class="container">© <span id="year"></span> Services Fiz · <span data-i18n="footer">Entretien de piscines et spas à Québec et Lévis</span></div>
   </footer>
-  <script src="lang.js?v=5"></script>
+  <script src="lang.js?v=7"></script>
 </body>
 </html>

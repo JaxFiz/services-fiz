@@ -22,6 +22,8 @@ var EN = {
   g4: "Balanced water all summer", g5: "On the job", g6: "Bottom cleaning",
   ba_lead: "From green to crystal clear: real results at our clients' homes.",
   before: "Before", after: "After",
+  nav_reviews: "Reviews", reviews_title: "What our clients say",
+  reviews_lead: "100% recommended on Facebook (reviews in French).", reviews_link: "See all reviews",
   contact_title: "Get in touch",
   contact_lead: "Spots for next season fill up fast. Ask for your free quote.",
   c_phone: "Phone:", c_email: "Email:", c_area: "Service area:", c_area_val: "Québec City and Lévis",
