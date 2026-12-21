@@ -17,6 +17,7 @@ HEAD = """<!DOCTYPE html>
   <link rel="apple-touch-icon" href="/images/icon.png">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
+  <meta name="google-site-verification" content="y_EIUikFyU1pYCReM6Mhshrt7b2fOhYNYaIdu9jdhvE">
   <link rel="canonical" href="https://servicesfiz.com/{canon}">
   <meta property="og:image" content="https://servicesfiz.com/images/logo.jpg">
   <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
