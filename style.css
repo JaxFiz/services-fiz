@@ -82,3 +82,4 @@ h2{font-size:clamp(1.8rem,3.2vw,2.4rem);margin:0 0 10px;color:var(--navy);font-w
 .hero .btn-ghost:hover{background:rgba(255,255,255,.2);border-color:#fff}
 .perks{padding-top:64px}
 @media (max-width:720px){.hero{min-height:calc(100svh - 100px);padding:56px 0;background:linear-gradient(180deg,rgba(8,31,64,.35) 0%,rgba(8,31,64,.75) 100%),url("images/hero.jpg?v=11") 50% 50%/cover;align-items:flex-end}.hero-actions .btn{flex:1 1 100%;text-align:center}}
+.hero>.container{width:100%}
