@@ -60,7 +60,7 @@ function setLang(lang) {
 }
 
 // Live open/closed line. Season dates are month-day, inclusive.
-var SEASON = { start: [5, 1], end: [10, 31] };
+var SEASON = { start: [4, 1], end: [10, 31] };
 var HOURS = { open: 7, close: 20 };
 var MONTHS = {
   fr: ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],
