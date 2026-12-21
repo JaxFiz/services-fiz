@@ -2,7 +2,7 @@
 Edit src/partials (header, footer) and src/pages, never the generated HTML."""
 import json, os, re
 
-V = {"css": 20, "lang": 25, "menu": 2, "form": 5}
+V = {"css": 21, "lang": 26, "menu": 2, "form": 5}
 ROOT = os.path.dirname(os.path.abspath(__file__))
 def read(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 
@@ -26,7 +26,7 @@ HEAD = """<!DOCTYPE html>
 <body>
 """
 header, footer = read("src/partials/header.html"), read("src/partials/footer.html")
-NAV = {"confidentialite": "/confidentialite/", "services": "/services/", "realisations": "/realisations/", "avis": "/avis/", "soumission": "/soumission/"}
+NAV = {"faq": "/faq/", "confidentialite": "/confidentialite/", "services": "/services/", "realisations": "/realisations/", "avis": "/avis/", "soumission": "/soumission/"}
 
 for name in sorted(os.listdir(os.path.join(ROOT, "src/pages"))):
     raw = read("src/pages/" + name)

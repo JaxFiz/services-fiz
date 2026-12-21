@@ -1,0 +1,18 @@
+# Services Fiz
+
+> Services Fiz S.E.N.C. is a pool and spa maintenance company serving Québec City and Lévis (Québec, Canada). Services are offered in French and English.
+
+- Services: pool opening (spring), pool closing / winterizing (fall), weekly pool maintenance, spa and hot tub care, green pool / algae cleanup. No repairs.
+- Area: Québec City and Lévis.
+- Season: April to October, 7 a.m. to 8 p.m., 7 days a week. Closed in winter, but bookings for next season are taken year-round.
+- Quotes: free, via https://servicesfiz.com/soumission/ or 581-710-5494. Reply within 24 hours, usually under 1 hour.
+- Contact: info@servicesfiz.com, 581-710-5494, https://www.facebook.com/servicesfiz
+- Reviews: 100% recommended on Facebook.
+
+## Pages
+- [Home](https://servicesfiz.com/)
+- [Services](https://servicesfiz.com/services/): details of each service
+- [Our work](https://servicesfiz.com/realisations/): before/after photos
+- [Reviews](https://servicesfiz.com/avis/)
+- [FAQ](https://servicesfiz.com/faq/)
+- [Free quote](https://servicesfiz.com/soumission/)

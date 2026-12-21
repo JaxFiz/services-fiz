@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr" data-title-en="FAQ | Services Fiz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questions fréquentes | Services Fiz</title>
+  <meta name="description" content="Réponses aux questions fréquentes sur l'ouverture, la fermeture et l'entretien de piscines et spas à Québec et Lévis.">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/images/icon.png">
+  <meta property="og:title" content="Questions fréquentes | Services Fiz">
+  <meta property="og:description" content="Réponses aux questions fréquentes sur l'ouverture, la fermeture et l'entretien de piscines et spas à Québec et Lévis.">
+  <meta name="google-site-verification" content="y_EIUikFyU1pYCReM6Mhshrt7b2fOhYNYaIdu9jdhvE">
+  <link rel="canonical" href="https://servicesfiz.com/faq/">
+  <meta property="og:image" content="https://servicesfiz.com/images/logo.jpg">
+  <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css?v=21">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Menu" aria-controls="drawer" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a href="/" class="logo"><img src="/images/logo-header.jpg" alt="Services Fiz, entretien de piscine et spa" height="52"></a>
+      <nav>
+        <a href="/services/" data-i18n="nav_services">Services</a>
+        <a href="/realisations/" data-i18n="nav_photos">Photos</a>
+        <a href="/avis/" data-i18n="nav_reviews">Avis</a>
+        <a href="/faq/" aria-current="page" data-i18n="nav_faq">FAQ</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch to English">EN</button>
+        <a href="/soumission/" class="btn btn-small" data-i18n="nav_quote">Soumission</a>
+      </nav>
+    </div>
+    <div class="status-bar">
+      <div class="container status-row">
+        <span class="status-area">📍 <span data-i18n="st_area">Québec et Lévis</span></span>
+        <span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span>
+        <button type="button" class="lang-mini" id="lang-mini" aria-label="Switch to English">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+    <div class="drawer-head">
+      <img src="/images/logo-header.jpg" alt="Services Fiz" height="40">
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Fermer">✕</button>
+    </div>
+    <div class="drawer-body">
+      <p class="drawer-label" data-i18n="m_now">En ce moment</p>
+      <a href="/soumission/" class="drawer-promo promo-book" data-i18n="cta_quote">Soumission gratuite</a>
+      <div class="drawer-promo promo-status"><span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span></div>
+      <p class="drawer-label" data-i18n="m_services">Nos services</p>
+        <a href="/services/#ouverture" class="drawer-item"><span data-i18n="s1_title">Ouverture de piscine</span><span class="chev">›</span></a>
+        <a href="/services/#fermeture" class="drawer-item"><span data-i18n="s2_title">Fermeture de piscine</span><span class="chev">›</span></a>
+        <a href="/services/#entretien" class="drawer-item"><span data-i18n="s3_title">Entretien hebdomadaire</span><span class="chev">›</span></a>
+        <a href="/services/#spa" class="drawer-item"><span data-i18n="s4_title">Entretien de spa</span><span class="chev">›</span></a>
+        <a href="/services/#piscine-verte" class="drawer-item"><span data-i18n="s5_title">Piscine verte</span><span class="chev">›</span></a>
+      <p class="drawer-label" data-i18n="m_more">Plus</p>
+      <a href="/realisations/" class="drawer-item"><span data-i18n="m_photos">Photos avant et après</span><span class="chev">›</span></a>
+      <a href="/avis/" class="drawer-item"><span data-i18n="m_reviews">Avis de clients</span><span class="chev">›</span></a>
+      <a href="/faq/" class="drawer-item"><span data-i18n="faq_title">Questions fréquentes</span><span class="chev">›</span></a>
+      <a href="/soumission/" class="drawer-item"><span data-i18n="f_contact_h">Nous joindre</span><span class="chev">›</span></a>
+      <ul class="drawer-info">
+        <li>📍 <span data-i18n="st_area">Québec et Lévis</span></li>
+        <li>🕖 <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span></li>
+        <li>✉️ <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a></li>
+        <li>🌐 <button type="button" class="drawer-lang" id="drawer-lang">English</button></li>
+      </ul>
+      <div class="drawer-actions">
+        <a href="tel:+15817105494" class="btn btn-ghost" data-i18n="m_call">Appeler</a>
+        <a href="/soumission/" class="btn" data-i18n="nav_quote">Soumission</a>
+      </div>
+      <a href="https://www.facebook.com/servicesfiz" class="drawer-fb" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
+    </div>
+  </aside>
+
+  <main id="top">
+    <section class="page-head">
+      <div class="container">
+        <h1 data-i18n="faq_title">Questions fréquentes</h1>
+        <p data-i18n="faq_lead">Les réponses aux questions qu'on nous pose le plus souvent.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container faq">
+        <details class="faq-item"><summary data-i18n="faq_q1">Quels secteurs desservez-vous?</summary><p data-i18n="faq_a1">Nous desservons la ville de Québec et Lévis.</p></details>
+        <details class="faq-item"><summary data-i18n="faq_q2">Quand devrais-je réserver l'ouverture de ma piscine?</summary><p data-i18n="faq_a2">Le plus tôt possible : notre saison commence en avril et les places du printemps partent vite. Vous pouvez réserver dès maintenant, même en hiver.</p></details>
+        <details class="faq-item"><summary data-i18n="faq_q3">Quelles sont vos heures?</summary><p data-i18n="faq_a3">En saison, de 7 h à 20 h, 7 jours sur 7. Nous sommes fermés l'hiver, mais vous pouvez toujours nous écrire pour réserver.</p></details>
+        <details class="faq-item"><summary data-i18n="faq_q4">Ma piscine est verte. Pouvez-vous la récupérer?</summary><p data-i18n="faq_a4">Oui. Nous traitons les algues pour redonner une eau claire aux piscines négligées. Voyez nos photos avant/après dans la page Réalisations.</p></details>
+        <details class="faq-item"><summary data-i18n="faq_q5">Entretenez-vous aussi les spas?</summary><p data-i18n="faq_a5">Oui : vidange, nettoyage, changement de filtre et traitement de l'eau pour spas et bains à remous.</p></details>
+        <details class="faq-item"><summary data-i18n="faq_q6">Faites-vous les réparations?</summary><p data-i18n="faq_a6">Non. Nous nous spécialisons dans l'ouverture, la fermeture et l'entretien des piscines et des spas.</p></details>
+        <details class="faq-item"><summary data-i18n="faq_q7">Comment obtenir une soumission?</summary><p data-i18n="faq_a7">Remplissez le formulaire de soumission ou appelez-nous au 581-710-5494. Quelqu'un vous contactera d'ici 24 heures, et nous répondons habituellement en moins d'une heure.</p></details>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2 data-i18n="cta_title">Prêt pour la saison 2027?</h2>
+          <p data-i18n="cta_text">Les places partent vite au printemps. Réservez votre ouverture dès maintenant.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="/soumission/" class="btn btn-light" data-i18n="nav_quote">Soumission</a>
+          <a href="tel:+15817105494" class="btn btn-outline-light">581-710-5494</a>
+        </div>
+      </div>
+    </section>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr-CA", "mainEntity": [{"@type": "Question", "name": "Quels secteurs desservez-vous?", "acceptedAnswer": {"@type": "Answer", "text": "Nous desservons la ville de Québec et Lévis."}}, {"@type": "Question", "name": "Quand devrais-je réserver l'ouverture de ma piscine?", "acceptedAnswer": {"@type": "Answer", "text": "Le plus tôt possible : notre saison commence en avril et les places du printemps partent vite. Vous pouvez réserver dès maintenant, même en hiver."}}, {"@type": "Question", "name": "Quelles sont vos heures?", "acceptedAnswer": {"@type": "Answer", "text": "En saison, de 7 h à 20 h, 7 jours sur 7. Nous sommes fermés l'hiver, mais vous pouvez toujours nous écrire pour réserver."}}, {"@type": "Question", "name": "Ma piscine est verte. Pouvez-vous la récupérer?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Nous traitons les algues pour redonner une eau claire aux piscines négligées. Voyez nos photos avant/après dans la page Réalisations."}}, {"@type": "Question", "name": "Entretenez-vous aussi les spas?", "acceptedAnswer": {"@type": "Answer", "text": "Oui : vidange, nettoyage, changement de filtre et traitement de l'eau pour spas et bains à remous."}}, {"@type": "Question", "name": "Faites-vous les réparations?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Nous nous spécialisons dans l'ouverture, la fermeture et l'entretien des piscines et des spas."}}, {"@type": "Question", "name": "Comment obtenir une soumission?", "acceptedAnswer": {"@type": "Answer", "text": "Remplissez le formulaire de soumission ou appelez-nous au 581-710-5494. Quelqu'un vous contactera d'ici 24 heures, et nous répondons habituellement en moins d'une heure."}}]}</script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="/images/logo.jpg" alt="Services Fiz" class="footer-logo" height="64">
+        <p data-i18n="footer">Entretien de piscines et spas à Québec et Lévis</p>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="f_nav">Navigation</p>
+        <a href="/services/" data-i18n="nav_services">Services</a>
+        <a href="/realisations/" data-i18n="nav_photos">Photos</a>
+        <a href="/avis/" data-i18n="nav_reviews">Avis</a>
+        <a href="/faq/" data-i18n="nav_faq">FAQ</a>
+        <a href="/soumission/" data-i18n="nav_quote">Soumission</a>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="f_contact_h">Nous joindre</p>
+        <a href="tel:+15817105494">581-710-5494</a>
+        <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a>
+        <a href="https://www.facebook.com/servicesfiz" target="_blank" rel="noopener">Facebook</a>
+        <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span>
+      </div>
+    </div>
+    <div class="container footer-copy">© <span id="year"></span> Services Fiz S.E.N.C. <a href="/confidentialite/" class="footer-legal" data-i18n="privacy_link">Politique de confidentialité</a></div>
+  </footer>
+  <script src="/lang.js?v=26"></script>
+  <script src="/menu.js?v=2"></script>
+</body>
+</html>
