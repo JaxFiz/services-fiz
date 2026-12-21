@@ -1,3 +1,5 @@
+@font-face{font-family:Montserrat;font-style:normal;font-weight:500 800;font-display:swap;src:url("/fonts/montserrat.woff2") format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url("/fonts/inter.woff2") format("woff2")}
 :root{--navy:#0b2d5b;--blue:#1565c0;--sky:#3f8fd8;--ice:#eef5fc;--line:#dbe6f2;--text:#1c2b3a;--muted:#5b6b7d;--white:#fff}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -184,3 +186,11 @@ nav a[aria-current=page]{color:var(--blue);box-shadow:inset 0 -2px 0 var(--blue)
 .footer-logo{width:auto;height:64px}
 .notfound{text-align:left;min-height:50vh}.notfound h1{color:var(--navy);font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 12px}
 @media(max-width:720px){.tile-arrow{display:none}.tile-body{padding:14px}}
+.policy{max-width:780px}
+.policy h2{font-size:1.35rem;margin:36px 0 10px}
+.policy p,.policy li{color:var(--text);font-size:1.02rem}
+.policy ul{padding-left:20px}
+.policy .updated{color:var(--muted);font-size:.9rem}
+.form-note{margin:0;font-size:.85rem;color:#c9d9ee;line-height:1.5}
+.form-note a{color:#fff}
+.footer-legal{display:inline!important;margin-left:12px;color:#b9cbe2!important}

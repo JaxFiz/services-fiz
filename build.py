@@ -2,7 +2,7 @@
 Edit src/partials (header, footer) and src/pages, never the generated HTML."""
 import json, os, re
 
-V = {"css": 18, "lang": 19, "menu": 2, "form": 4}
+V = {"css": 19, "lang": 20, "menu": 2, "form": 5}
 ROOT = os.path.dirname(os.path.abspath(__file__))
 def read(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 
@@ -18,15 +18,13 @@ HEAD = """<!DOCTYPE html>
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
   <meta property="og:image" content="https://servicesfiz.com/images/logo.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css?v={css}">
 </head>
 <body>
 """
 header, footer = read("src/partials/header.html"), read("src/partials/footer.html")
-NAV = {"services": "/services/", "realisations": "/realisations/", "avis": "/avis/", "soumission": "/soumission/"}
+NAV = {"confidentialite": "/confidentialite/", "services": "/services/", "realisations": "/realisations/", "avis": "/avis/", "soumission": "/soumission/"}
 
 for name in sorted(os.listdir(os.path.join(ROOT, "src/pages"))):
     raw = read("src/pages/" + name)

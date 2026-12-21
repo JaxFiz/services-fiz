@@ -10,10 +10,8 @@
   <meta property="og:title" content="Soumission gratuite | Services Fiz">
   <meta property="og:description" content="Demandez votre soumission gratuite pour l'ouverture, la fermeture ou l'entretien de votre piscine ou spa.">
   <meta property="og:image" content="https://servicesfiz.com/images/logo.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css?v=18">
+  <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css?v=19">
 </head>
 <body>
   <header class="site-header">
@@ -110,6 +108,7 @@
           <label><span data-i18n="f_message">Message</span><textarea name="message" rows="4"></textarea></label>
           <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button class="btn" type="submit" data-i18n="f_send">Envoyer la demande</button>
+          <p class="form-note"><span data-i18n="form_note">Vos renseignements servent uniquement à répondre à votre demande. Ils ne sont jamais vendus ni partagés à des fins publicitaires.</span> <a href="/confidentialite/" data-i18n="privacy_link">Politique de confidentialité</a></p>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -136,10 +135,10 @@
         <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span>
       </div>
     </div>
-    <div class="container footer-copy">© <span id="year"></span> Services Fiz</div>
+    <div class="container footer-copy">© <span id="year"></span> Services Fiz <a href="/confidentialite/" class="footer-legal" data-i18n="privacy_link">Politique de confidentialité</a></div>
   </footer>
-  <script src="/lang.js?v=19"></script>
+  <script src="/lang.js?v=20"></script>
   <script src="/menu.js?v=2"></script>
-  <script src="/form.js?v=4"></script>
+  <script src="/form.js?v=5"></script>
 </body>
 </html>
