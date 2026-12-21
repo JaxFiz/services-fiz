@@ -6,7 +6,6 @@ h1,h2,h3,.btn,.eyebrow,nav a{font-family:Montserrat,Inter,sans-serif}
 .container{max-width:1160px;margin:0 auto;padding:0 24px}
 a{color:var(--blue)}
 img{max-width:100%}
-.season-banner{background:var(--navy);color:#dbe9f8;text-align:center;padding:9px 16px;font-size:.9rem;letter-spacing:.2px}
 .site-header{position:sticky;top:0;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);z-index:10}
 .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
 .logo img{height:52px;width:auto;display:block}
@@ -83,3 +82,12 @@ h2{font-size:clamp(1.8rem,3.2vw,2.4rem);margin:0 0 10px;color:var(--navy);font-w
 .perks{padding-top:64px}
 @media (max-width:720px){.hero{min-height:calc(100svh - 100px);padding:56px 0;background:linear-gradient(180deg,rgba(8,31,64,.35) 0%,rgba(8,31,64,.75) 100%),url("images/hero.jpg?v=11") 50% 50%/cover;align-items:flex-end}.hero-actions .btn{flex:1 1 100%;text-align:center}}
 .hero>.container{width:100%}
+.status-bar{background:var(--ice);border-top:1px solid var(--line);font-size:.86rem;color:var(--navy)}
+.status-row{display:flex;align-items:center;gap:18px;height:36px;white-space:nowrap}
+.status-area{font-weight:600}
+.status-now{display:inline-flex;align-items:center;gap:7px;font-weight:600}
+.status-now .dot{width:9px;height:9px;border-radius:50%;background:#c62828;box-shadow:0 0 0 3px rgba(198,40,40,.15)}
+.status-now.open .dot{background:#2e7d32;box-shadow:0 0 0 3px rgba(46,125,50,.18)}
+.status-book{margin-left:auto;font-weight:700;text-decoration:none}
+.status-book:hover{text-decoration:underline}
+@media(max-width:720px){.status-row{justify-content:center;font-size:.8rem;height:34px}.status-area,.status-book{display:none}}

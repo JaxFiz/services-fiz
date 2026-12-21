@@ -11,10 +11,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
-  <div class="season-banner" data-i18n="banner">Fermé pour l'hiver. Réservez dès maintenant votre ouverture de piscine pour l'été!</div>
   <header class="site-header">
     <div class="container nav">
       <a href="#top" class="logo"><img src="images/logo-header.jpg" alt="Services Fiz, entretien de piscine et spa" height="52"></a>
@@ -25,6 +24,13 @@
         <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch to English">EN</button>
         <a href="#contact" class="btn btn-small" data-i18n="nav_quote">Soumission</a>
       </nav>
+    </div>
+    <div class="status-bar">
+      <div class="container status-row">
+        <span class="status-area">📍 <span data-i18n="st_area">Québec et Lévis</span></span>
+        <span class="status-now" id="status-now"><span class="dot"></span><span id="status-text">Fermé pour l'hiver</span></span>
+        <a href="#contact" class="status-book" data-i18n="st_book">Réservez votre ouverture</a>
+      </div>
     </div>
   </header>
 
@@ -158,6 +164,6 @@
   <footer class="site-footer">
     <div class="container">© <span id="year"></span> Services Fiz · <span data-i18n="footer">Entretien de piscines et spas à Québec et Lévis</span></div>
   </footer>
-  <script src="lang.js?v=13"></script>
+  <script src="lang.js?v=14"></script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 // French is the default text in index.html. English is shown when the
 // visitor's device is set to English, or when they press the EN button.
 var EN = {
-  banner: "Closed for the winter. Book your pool opening for summer now!",
+  st_area: "Québec City and Lévis", st_book: "Book your opening",
   hero_badge: "2027 season: now booking",
   hero_proof: "100% recommended by our clients",
   p1_t: "Local business", p1: "Serving Québec City and Lévis",
@@ -56,7 +56,43 @@ function setLang(lang) {
   btn.textContent = meta[lang].toggle;
   btn.setAttribute("aria-label", meta[lang].label);
   currentLang = lang;
+  if (typeof updateStatus === "function") updateStatus();
 }
+
+// Live open/closed line. Season dates are month-day, inclusive.
+var SEASON = { start: [5, 1], end: [10, 31] };
+var HOURS = { open: 7, close: 20 };
+var MONTHS = {
+  fr: ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],
+  en: ["January","February","March","April","May","June","July","August","September","October","November","December"]
+};
+function quebecNow() {
+  var parts = {};
+  new Intl.DateTimeFormat("en-CA", { timeZone: "America/Toronto", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", hourCycle: "h23" })
+    .formatToParts(new Date()).forEach(function (p) { parts[p.type] = +p.value; });
+  return parts;
+}
+function updateStatus() {
+  var el = document.getElementById("status-now");
+  if (!el) return;
+  var n = quebecNow(), md = n.month * 100 + n.day;
+  var inSeason = md >= SEASON.start[0] * 100 + SEASON.start[1] && md <= SEASON.end[0] * 100 + SEASON.end[1];
+  var fr = currentLang !== "en", text, open = false;
+  if (!inSeason) {
+    var m = MONTHS[fr ? "fr" : "en"][SEASON.start[0] - 1];
+    text = fr ? "Fermé pour l'hiver · Ouverture en " + m : "Closed for the winter · Opening in " + m;
+  } else if (n.hour >= HOURS.open && n.hour < HOURS.close) {
+    open = true;
+    text = fr ? "Ouvert · Ferme à " + HOURS.close + " h" : "Open · Closes at " + (HOURS.close - 12) + " p.m.";
+  } else {
+    var tomorrow = n.hour >= HOURS.close;
+    text = fr ? "Fermé · Ouvre " + (tomorrow ? "demain" : "aujourd'hui") + " à " + HOURS.open + " h"
+              : "Closed · Opens " + (tomorrow ? "tomorrow" : "today") + " at " + HOURS.open + " a.m.";
+  }
+  el.classList.toggle("open", open);
+  document.getElementById("status-text").textContent = text;
+}
+setInterval(updateStatus, 60000);
 
 var saved = null;
 try { saved = localStorage.getItem("lang"); } catch (e) {}
