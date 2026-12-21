@@ -1,6 +1,8 @@
 // French is the default text in index.html. English is shown when the
 // visitor's device is set to English, or when they press the EN button.
 var EN = {
+  m_now: "Right now", m_book: "Book your 2027 opening", m_services: "Our services", m_more: "More",
+  m_photos: "Before and after photos", m_reviews: "Client reviews", m_hours: "7 a.m. to 8 p.m., 7 days a week in season", m_call: "Call",
   st_area: "Québec City and Lévis", st_book: "Book your opening",
   hero_badge: "2027 season: now booking",
   hero_proof: "100% recommended by our clients",
@@ -55,6 +57,8 @@ function setLang(lang) {
   var btn = document.getElementById("lang-toggle");
   btn.textContent = meta[lang].toggle;
   btn.setAttribute("aria-label", meta[lang].label);
+  var dl = document.getElementById("drawer-lang");
+  if (dl) dl.textContent = lang === "en" ? "Français" : "English";
   currentLang = lang;
   if (typeof updateStatus === "function") updateStatus();
 }
@@ -73,8 +77,6 @@ function quebecNow() {
   return parts;
 }
 function updateStatus() {
-  var el = document.getElementById("status-now");
-  if (!el) return;
   var n = quebecNow(), md = n.month * 100 + n.day;
   var inSeason = md >= SEASON.start[0] * 100 + SEASON.start[1] && md <= SEASON.end[0] * 100 + SEASON.end[1];
   var fr = currentLang !== "en", text, open = false;
@@ -89,8 +91,10 @@ function updateStatus() {
     text = fr ? "Fermé · Ouvre " + (tomorrow ? "demain" : "aujourd'hui") + " à " + HOURS.open + " h"
               : "Closed · Opens " + (tomorrow ? "tomorrow" : "today") + " at " + HOURS.open + " a.m.";
   }
-  el.classList.toggle("open", open);
-  document.getElementById("status-text").textContent = text;
+  document.querySelectorAll(".status-now").forEach(function (el) {
+    el.classList.toggle("open", open);
+    el.querySelector(".status-text").textContent = text;
+  });
 }
 setInterval(updateStatus, 60000);
 
