@@ -79,7 +79,7 @@ var EN = {
   faq_a6: "No. We specialize in opening, closing and maintaining pools and spas.",
   faq_q7: "How do I get a quote?",
   faq_a7: "Fill out the quote form or call us at 581-710-5494. Someone will contact you within 24 hours, and we usually reply in under an hour.",
-  area_title: "Areas we serve", area_lead: "Everywhere in Québec City and the surrounding area, from Shannon to Pintendre.", area_qc: "Québec City", area_env: "Surrounding area", area_lev: "South Shore", area_note: "Don't see your area? Write to us, we probably come to you.",
+  area_title: "Areas we serve", area_lead: "Everywhere in Québec City and the surrounding area, from Shannon to Pintendre.", area_qc: "Québec City", area_env: "Surrounding area", area_lev: "South Shore", area_note_t: "Don't see your area?", area_note: "Write to us, we probably come to you.", area_note_btn: "Write to us",
   nf_title: "Oops, this page can't be found.", nf_text: "The link may be broken or the page has moved. Here's where to go:", nf_home: "Back to home",
   ask_quote: "Request a quote", cta_title: "Ready for the 2027 season?", cta_text: "Spring spots go fast. Book your opening now."
 };

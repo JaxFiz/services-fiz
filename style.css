@@ -207,7 +207,16 @@ nav a[aria-current=page]{color:var(--blue);box-shadow:inset 0 -2px 0 var(--blue)
 .areas h3{margin:0 0 12px;color:var(--navy);font-size:1.05rem}
 .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.9rem;color:var(--navy);font-weight:500}
-.area-note{margin:28px 0 0;color:var(--muted)}
+.area-note{margin:32px 0 0;display:flex;align-items:center;gap:20px;background:#eaf3ff;border:2px solid var(--blue);border-radius:16px;padding:22px 26px}
+.area-note-icon{flex:none;width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center}
+.area-note-icon svg{width:28px;height:28px}
+.area-note-text{flex:1}
+.area-note-text strong{display:block;font-family:Montserrat,Inter,sans-serif;font-size:1.25rem;color:var(--navy)}
+.area-note-text p{margin:4px 0 0;font-size:1.05rem;color:var(--navy)}
+.area-note-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn-ghost-dark{background:transparent;color:var(--navy)!important;border-color:var(--navy)}
+.btn-ghost-dark:hover{background:var(--navy);color:#fff!important}
+@media(max-width:700px){.area-note{flex-direction:column;align-items:flex-start;text-align:left}.area-note-actions{width:100%;flex-direction:column}.area-note-actions .btn{text-align:center;white-space:nowrap}}
 @media(max-width:900px){.areas{grid-template-columns:1fr}}
 .area-wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
 .area-wrap .areas{grid-template-columns:1fr}
