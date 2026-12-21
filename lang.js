@@ -66,7 +66,7 @@ var EN = {
   faq_lead: "Answers to the questions we hear most often.",
   nav_faq: "FAQ",
   faq_q1: "Which areas do you serve?",
-  faq_a1: "We serve Québec City and Lévis.",
+  faq_a1: "Everywhere in Québec City and the surrounding area, from Shannon to Pintendre: Charlesbourg, Beauport, Sainte-Foy, Val-Bélair, Lac-Beauport, Lévis, Saint-Nicolas and more. Area not listed? Write to us.",
   faq_q2: "When should I book my pool opening?",
   faq_a2: "As early as possible: our season starts in April and spring spots go fast. You can book now, even in winter.",
   faq_q3: "What are your hours?",
@@ -79,6 +79,7 @@ var EN = {
   faq_a6: "No. We specialize in opening, closing and maintaining pools and spas.",
   faq_q7: "How do I get a quote?",
   faq_a7: "Fill out the quote form or call us at 581-710-5494. Someone will contact you within 24 hours, and we usually reply in under an hour.",
+  area_title: "Areas we serve", area_lead: "Everywhere in Québec City and the surrounding area, from Shannon to Pintendre.", area_qc: "Québec City", area_env: "Surrounding area", area_lev: "South Shore", area_note: "Don't see your area? Write to us, we probably come to you.",
   nf_title: "Oops, this page can't be found.", nf_text: "The link may be broken or the page has moved. Here's where to go:", nf_home: "Back to home",
   ask_quote: "Request a quote", cta_title: "Ready for the 2027 season?", cta_text: "Spring spots go fast. Book your opening now."
 };

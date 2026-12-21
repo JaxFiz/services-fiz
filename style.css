@@ -203,3 +203,18 @@ nav a[aria-current=page]{color:var(--blue);box-shadow:inset 0 -2px 0 var(--blue)
 .faq-item summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--blue)}
 .faq-item[open] summary::after{content:"−"}
 .faq-item p{margin:0 0 18px;color:var(--muted)}
+.areas{display:grid;grid-template-columns:2fr 1fr 1.3fr;gap:28px}
+.areas h3{margin:0 0 12px;color:var(--navy);font-size:1.05rem}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.9rem;color:var(--navy);font-weight:500}
+.area-note{margin:28px 0 0;color:var(--muted)}
+@media(max-width:900px){.areas{grid-template-columns:1fr}}
+.area-wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+.area-wrap .areas{grid-template-columns:1fr}
+.area-map{width:100%;height:auto;display:block;border-radius:18px;border:1px solid var(--line)}
+.map-label{font:600 16px Inter,sans-serif;fill:#0b2d5b}
+.map-big{font:800 21px Montserrat,sans-serif;fill:#0b2d5b}
+.map-minor{font:500 14px Inter,sans-serif;fill:#5b6b7d}
+.map-river{font:italic 600 15px Inter,sans-serif;fill:#3f8fd8}
+@media(max-width:900px){.area-wrap{grid-template-columns:1fr;gap:24px}}
+@media(max-width:720px){.chips li{padding:4px 11px;font-size:.82rem}.chips{gap:6px}}
