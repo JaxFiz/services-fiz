@@ -1,6 +1,6 @@
 // Sends the quote form to the Services Fiz CRM without leaving the page.
 (function () {
-  var ENDPOINT = "__ENDPOINT__";
+  var ENDPOINT = "https://therapeutic-pool-flow-pro.base44.app/functions/submitWebsiteRequest";
   var form = document.getElementById("quote-form");
   var status = document.getElementById("form-status");
   var btn = form.querySelector("button[type=submit]");
