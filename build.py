@@ -2,7 +2,7 @@
 Edit src/partials (header, footer) and src/pages, never the generated HTML."""
 import json, os, re
 
-V = {"css": 19, "lang": 21, "menu": 2, "form": 5}
+V = {"css": 19, "lang": 22, "menu": 2, "form": 5}
 ROOT = os.path.dirname(os.path.abspath(__file__))
 def read(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 

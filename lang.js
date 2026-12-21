@@ -52,7 +52,7 @@ var EN = {
   pp_why_t: "Why",
   pp_why: "To answer your request, prepare a quote and, if you become a client, schedule and bill our services. We won't send you advertising without your consent, and we never sell your information.",
   pp_where_t: "Where your information is kept",
-  pp_where: "Your request is saved in our client management software (Base44) and emailed to us (Namecheap Private Email). The site is hosted by GitHub Pages. These providers may store data on servers outside Québec, including in the United States. Only Services Fiz staff who need it to serve you can access it.",
+  pp_where: "Your request is saved in our client management software (Base44) and emailed to us through our email provider. The site is hosted by GitHub Pages. These providers may store data on servers outside Québec, including in the United States. Only Services Fiz staff who need it to serve you can access it.",
   pp_keep_t: "How long we keep it",
   pp_keep: "Requests that don't lead to a contract are deleted no later than 2 years after our last exchange. Client information is kept for as long as we work together, then for as long as tax laws require (6 years for invoices).",
   pp_cookie_t: "Cookies",
