@@ -15,11 +15,14 @@
   backdrop.addEventListener("click", function () { setOpen(false); });
   document.getElementById("drawer-close").addEventListener("click", function () { setOpen(false); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
-  drawer.querySelectorAll("a[href^='#']").forEach(function (a) {
+  // Close on any link tap (same-page anchors like /services/#spa don't reload the page).
+  drawer.querySelectorAll("a[href]").forEach(function (a) {
     a.addEventListener("click", function () {
       setOpen(false);
     });
   });
+  // Safari/Chrome restore pages from cache on Back: never come back with the menu open.
+  window.addEventListener("pageshow", function () { setOpen(false); });
   document.getElementById("drawer-lang").addEventListener("click", function () {
     document.getElementById("lang-toggle").click();
   });
