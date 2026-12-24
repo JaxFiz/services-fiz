@@ -24,9 +24,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0b2d5b">
   <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=28">
+  <link rel="stylesheet" href="/style.css?v=29">
 </head>
 <body>
+  <a href="#top" class="skip-link" data-i18n="skip">Aller au contenu</a>
   <header class="site-header">
     <div class="container nav">
       <button type="button" class="menu-btn" id="menu-btn" aria-label="Menu" aria-controls="drawer" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -42,7 +43,7 @@
     </div>
     <div class="status-bar">
       <div class="container status-row">
-        <span class="status-area">📍 <span data-i18n="st_area">Québec et Lévis</span></span>
+        <span class="status-area"><span aria-hidden="true">📍</span> <span data-i18n="st_area">Québec et Lévis</span></span>
         <span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span>
         <button type="button" class="lang-mini" id="lang-mini" aria-label="Switch to English">EN</button>
       </div>
@@ -50,7 +51,7 @@
   </header>
 
   <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
-  <aside class="drawer" id="drawer" aria-label="Menu" inert>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" inert>
     <div class="drawer-head">
       <img src="/images/logo-header.jpg" alt="Services Fiz" height="40">
       <button type="button" class="drawer-close" id="drawer-close" aria-label="Fermer">✕</button>
@@ -60,21 +61,21 @@
       <a href="/soumission/" class="drawer-promo promo-book" data-i18n="cta_quote">Soumission gratuite</a>
       <div class="drawer-promo promo-status"><span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span></div>
       <p class="drawer-label" data-i18n="m_services">Nos services</p>
-        <a href="/services/#ouverture" class="drawer-item"><span data-i18n="s1_title">Ouverture de piscine</span><span class="chev">›</span></a>
-        <a href="/services/#fermeture" class="drawer-item"><span data-i18n="s2_title">Fermeture de piscine</span><span class="chev">›</span></a>
-        <a href="/services/#entretien" class="drawer-item"><span data-i18n="s3_title">Entretien hebdomadaire</span><span class="chev">›</span></a>
-        <a href="/services/#spa" class="drawer-item"><span data-i18n="s4_title">Entretien de spa</span><span class="chev">›</span></a>
-        <a href="/services/#piscine-verte" class="drawer-item"><span data-i18n="s5_title">Piscine verte</span><span class="chev">›</span></a>
+        <a href="/services/#ouverture" class="drawer-item"><span data-i18n="s1_title">Ouverture de piscine</span><span class="chev" aria-hidden="true">›</span></a>
+        <a href="/services/#fermeture" class="drawer-item"><span data-i18n="s2_title">Fermeture de piscine</span><span class="chev" aria-hidden="true">›</span></a>
+        <a href="/services/#entretien" class="drawer-item"><span data-i18n="s3_title">Entretien hebdomadaire</span><span class="chev" aria-hidden="true">›</span></a>
+        <a href="/services/#spa" class="drawer-item"><span data-i18n="s4_title">Entretien de spa</span><span class="chev" aria-hidden="true">›</span></a>
+        <a href="/services/#piscine-verte" class="drawer-item"><span data-i18n="s5_title">Piscine verte</span><span class="chev" aria-hidden="true">›</span></a>
       <p class="drawer-label" data-i18n="m_more">Plus</p>
-      <a href="/realisations/" class="drawer-item"><span data-i18n="m_photos">Photos avant et après</span><span class="chev">›</span></a>
-      <a href="/avis/" class="drawer-item"><span data-i18n="m_reviews">Avis de clients</span><span class="chev">›</span></a>
-      <a href="/faq/" class="drawer-item"><span data-i18n="faq_title">Questions fréquentes</span><span class="chev">›</span></a>
-      <a href="/soumission/" class="drawer-item"><span data-i18n="f_contact_h">Nous joindre</span><span class="chev">›</span></a>
+      <a href="/realisations/" class="drawer-item"><span data-i18n="m_photos">Photos avant et après</span><span class="chev" aria-hidden="true">›</span></a>
+      <a href="/avis/" class="drawer-item"><span data-i18n="m_reviews">Avis de clients</span><span class="chev" aria-hidden="true">›</span></a>
+      <a href="/faq/" class="drawer-item"><span data-i18n="faq_title">Questions fréquentes</span><span class="chev" aria-hidden="true">›</span></a>
+      <a href="/soumission/" class="drawer-item"><span data-i18n="f_contact_h">Nous joindre</span><span class="chev" aria-hidden="true">›</span></a>
       <ul class="drawer-info">
-        <li>📍 <span data-i18n="st_area">Québec et Lévis</span></li>
-        <li>🕖 <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span></li>
-        <li>✉️ <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a></li>
-        <li>🌐 <button type="button" class="drawer-lang" id="drawer-lang">English</button></li>
+        <li><span aria-hidden="true">📍</span> <span data-i18n="st_area">Québec et Lévis</span></li>
+        <li><span aria-hidden="true">🕖</span> <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span></li>
+        <li><span aria-hidden="true">✉️</span> <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a></li>
+        <li><span aria-hidden="true">🌐</span> <button type="button" class="drawer-lang" id="drawer-lang">English</button></li>
       </ul>
       <div class="drawer-actions">
         <a href="tel:+15817105494" class="btn btn-ghost" data-i18n="m_call">Appeler</a>
@@ -84,7 +85,7 @@
     </div>
   </aside>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
     <section class="page-head">
       <div class="container">
         <h1 data-i18n="pp_title">Politique de confidentialité</h1>
@@ -99,7 +100,7 @@
         <h2 data-i18n="pp_resp_t">Responsable de la protection des renseignements personnels</h2>
         <p data-i18n="pp_resp">Jacob Fiset, copropriétaire de Services Fiz S.E.N.C., est responsable de la protection des renseignements personnels. Pour toute question, demande d'accès, de correction ou de suppression : info@servicesfiz.com ou 581-710-5494.</p>
         <h2 data-i18n="pp_what_t">Ce que nous recueillons</h2>
-        <p data-i18n="pp_what">Seulement ce que vous nous donnez dans le formulaire de soumission : votre nom, votre téléphone et/ou votre courriel, votre façon préférée d'être contacté, le service souhaité et votre message. Nous ne demandons jamais d'information de paiement sur le site.</p>
+        <p data-i18n="pp_what">Seulement ce que vous nous donnez dans le formulaire de soumission : votre nom, votre téléphone et/ou votre courriel, votre façon préférée d'être contacté, le service souhaité et votre message. Nous ne demandons jamais d'information de paiement sur le site. Nous vous textons seulement si vous choisissez « Texto », et uniquement au sujet de votre demande; vous pouvez retirer ce consentement en tout temps.</p>
         <p data-i18n="pp_what2">Si vous devenez client, nous conservons aussi dans notre logiciel de gestion de clientèle votre adresse, les détails de votre piscine ou spa, l'historique des visites (analyses d'eau, produits ajoutés, notes et photos) ainsi que vos factures. Les numéros de carte de paiement complets n'y sont jamais conservés.</p>
         <h2 data-i18n="pp_why_t">Pourquoi</h2>
         <p data-i18n="pp_why">Pour répondre à votre demande, vous préparer une soumission et, si vous devenez client, planifier et facturer nos services. Nous ne vous enverrons pas de publicité sans votre accord, et nous ne vendons jamais vos renseignements.</p>
@@ -141,7 +142,7 @@
     </div>
     <div class="container footer-copy">© <span id="year"></span> Services Fiz S.E.N.C. <a href="/confidentialite/" class="footer-legal" data-i18n="privacy_link">Politique de confidentialité</a></div>
   </footer>
-  <script src="/lang.js?v=28"></script>
-  <script src="/menu.js?v=4"></script>
+  <script src="/lang.js?v=29"></script>
+  <script src="/menu.js?v=5"></script>
 </body>
 </html>

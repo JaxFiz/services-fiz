@@ -33,6 +33,7 @@ var EN = {
   contact_lead: "Spots for next season fill up fast. Ask for your free quote.",
   c_phone: "Phone:", c_email: "Email:", c_area: "Service area:", c_area_val: "Québec City and Lévis",
   c_hours: "Hours:", c_hours_val: "7 a.m. to 8 p.m., 7 days a week in season (closed in winter)",
+  skip: "Skip to content", sms_note: "By choosing \"Text\", you agree that Services Fiz may text you about this request only, never for advertising. To stop, just tell us at any time.",
   f_name: "Name", f_phone: "Phone", f_email: "Email", f_pref: "How would you like us to contact you?", f_pref_call: "Call", f_pref_sms: "Text (SMS)", f_pref_email: "Email", f_service: "Service needed", f_other: "Other",
   f_message: "Message", f_send: "Send request",
   footer: "Pool and spa services in Québec City and Lévis",
@@ -48,7 +49,7 @@ var EN = {
   pp_resp_t: "Person in charge of personal information",
   pp_resp: "Jacob Fiset, co-owner of Services Fiz S.E.N.C., is the person in charge of protecting personal information. For any question, or to access, correct or delete your information: info@servicesfiz.com or 581-710-5494.",
   pp_what_t: "What we collect",
-  pp_what: "Only what you give us in the quote form: your name, your phone number and/or email, how you prefer to be contacted, the service you need and your message. We never ask for payment information on the site.",
+  pp_what: "Only what you give us in the quote form: your name, your phone number and/or email, how you prefer to be contacted, the service you need and your message. We never ask for payment information on the site. We only text you if you choose \"Text\", and only about your request; you can withdraw that consent at any time.",
   pp_what2: "If you become a client, our client management software also keeps your address, your pool or spa details, your visit history (water tests, chemicals added, notes and photos) and your invoices. Full payment card numbers are never stored there.",
   pp_why_t: "Why",
   pp_why: "To answer your request, prepare a quote and, if you become a client, schedule and bill our services. We won't send you advertising without your consent, and we never sell your information.",
@@ -83,6 +84,31 @@ var EN = {
   nf_title: "Oops, this page can't be found.", nf_text: "The link may be broken or the page has moved. Here's where to go:", nf_home: "Back to home",
   ask_quote: "Request a quote", cta_title: "Ready for the 2027 season?", cta_text: "Spring spots go fast. Book your opening now."
 };
+// English for image descriptions and screen-reader labels, keyed by the French text.
+var ATTR_EN = {
+  "Carte du territoire desservi par Services Fiz : ville de Québec, de Shannon à Lac-Beauport, et Lévis jusqu'à Pintendre": "Map of the area Services Fiz covers: Québec City, from Shannon to Lac-Beauport, and Lévis as far as Pintendre",
+  "Filtreur et pompe hivernisés sous housses": "Filter and pump winterized under covers",
+  "Fond de piscine couvert d'algues avant le nettoyage": "Pool floor covered in algae before cleaning",
+  "Même piscine, eau bleue après le nettoyage": "Same pool, blue water after cleaning",
+  "Même piscine, eau claire après le traitement": "Same pool, clear water after treatment",
+  "Piscine fermée pour l'hiver": "Pool closed for the winter",
+  "Piscine hors terre fermée, niveau d'eau abaissé pour l'hiver": "Closed above-ground pool, water level lowered for the winter",
+  "Piscine hors terre prête pour la baignade": "Above-ground pool ready for swimming",
+  "Piscine hors terre à l'eau claire au printemps": "Above-ground pool with clear water in spring",
+  "Piscine hors terre à l'eau claire": "Above-ground pool with clear water",
+  "Piscine nettoyée à l'aspirateur": "Pool being vacuumed",
+  "Piscine verte avant le traitement": "Green pool before treatment",
+  "Piscine à l'eau bleue et claire": "Pool with clear blue water",
+  "Services Fiz au travail, nettoyage d'une piscine": "Services Fiz at work cleaning a pool",
+  "Services Fiz, entretien de piscine et spa": "Services Fiz, pool and spa maintenance",
+  "Échelle de piscine retirée et rangée sur le patio": "Pool ladder removed and stored on the deck",
+  "Fermer": "Close", "5 étoiles": "5 stars", "Recommandé": "Recommended"
+};
+var ATTRS = [];
+document.querySelectorAll("img[alt], [aria-label]").forEach(function (el) {
+  var name = el.tagName === "IMG" ? "alt" : "aria-label", fr = el.getAttribute(name);
+  if (ATTR_EN[fr]) ATTRS.push({ el: el, name: name, fr: fr });
+});
 var FR = {};
 document.querySelectorAll("[data-i18n]").forEach(function (el) {
   FR[el.dataset.i18n] = el.textContent;
@@ -98,6 +124,7 @@ function setLang(lang) {
     var text = dict[el.dataset.i18n];
     if (text) el.textContent = text;
   });
+  ATTRS.forEach(function (a) { a.el.setAttribute(a.name, lang === "en" ? ATTR_EN[a.fr] : a.fr); });
   document.documentElement.lang = lang;
   document.title = meta[lang].title;
   var btn = document.getElementById("lang-toggle");

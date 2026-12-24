@@ -14,17 +14,32 @@
   var pre = new URLSearchParams(location.search).get("service");
   if (pre !== null && form.elements.service.options[+pre]) form.elements.service.selectedIndex = +pre;
 
+  // Texting consent is shown as soon as "Texto" is chosen.
+  var smsNote = document.getElementById("sms-note");
+  function toggleSmsNote() { smsNote.hidden = form.elements.pref.value !== "sms"; }
+  form.addEventListener("change", toggleSmsNote);
+  toggleSmsNote();
+
+  // Show the error and move to the field that needs fixing.
+  function fail(key, field) {
+    show(t(key), "err");
+    field.setAttribute("aria-invalid", "true");
+    field.setAttribute("aria-describedby", "form-status");
+    field.focus();
+  }
+  form.addEventListener("input", function (e) { e.target.removeAttribute("aria-invalid"); });
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var f = form.elements;
-    if (!f.name.value.trim() || (!f.phone.value.trim() && !f.email.value.trim())) return show(t("missing"), "err");
+    if (!f.name.value.trim() || (!f.phone.value.trim() && !f.email.value.trim())) return fail("missing", f.name.value.trim() ? f.phone : f.name);
     if (ENDPOINT.indexOf("http") !== 0) {
       location.href = "mailto:info@servicesfiz.com?subject=" + encodeURIComponent("Soumission - " + f.name.value) +
         "&body=" + encodeURIComponent([f.name.value, f.phone.value, f.email.value, f.pref.value, f.service.value, f.message.value].join("\n"));
       return;
     }
-    if (f.pref.value === "email" && !f.email.value.trim()) return show(t("needEmail"), "err");
-    if (f.pref.value !== "email" && !f.phone.value.trim()) return show(t("needPhone"), "err");
+    if (f.pref.value === "email" && !f.email.value.trim()) return fail("needEmail", f.email);
+    if (f.pref.value !== "email" && !f.phone.value.trim()) return fail("needPhone", f.phone);
     btn.disabled = true;
     show(t("sending"));
     fetch(ENDPOINT, {
@@ -37,7 +52,7 @@
         language: document.documentElement.lang
       })
     }).then(function (r) { return r.json().then(function (d) { if (!r.ok || !d.ok) throw new Error(d.error || r.status); }); })
-      .then(function () { form.reset(); form.classList.add("sent"); show(t("ok"), "ok"); })
+      .then(function () { form.reset(); toggleSmsNote(); form.classList.add("sent"); show(t("ok"), "ok"); })
       .catch(function () { show(t("err"), "err"); })
       .then(function () { btn.disabled = false; });
   });

@@ -21,9 +21,10 @@
           <fieldset class="pref">
             <legend data-i18n="f_pref">Comment préférez-vous être contacté?</legend>
             <label><input type="radio" name="pref" value="call" checked> <span data-i18n="f_pref_call">Appel</span></label>
-            <label><input type="radio" name="pref" value="sms"> <span data-i18n="f_pref_sms">Texto (SMS)</span></label>
+            <label><input type="radio" name="pref" value="sms" aria-describedby="sms-note"> <span data-i18n="f_pref_sms">Texto (SMS)</span></label>
             <label><input type="radio" name="pref" value="email"> <span data-i18n="f_pref_email">Courriel</span></label>
           </fieldset>
+          <p class="sms-note" id="sms-note" hidden data-i18n="sms_note">En choisissant « Texto », vous acceptez que Services Fiz vous texte au sujet de cette demande seulement, jamais pour de la publicité. Pour arrêter, dites-le-nous en tout temps.</p>
           <label><span data-i18n="f_service">Service souhaité</span>
             <select name="service">
               <option value="Ouverture de piscine" data-i18n="s1_title">Ouverture de piscine</option>

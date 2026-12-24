@@ -26,9 +26,10 @@
   <link rel="preload" as="image" href="/images/w/hero-800.webp" type="image/webp" media="(max-width:720px)" fetchpriority="high">
   <link rel="preload" as="image" href="/images/w/hero-1200.webp" type="image/webp" media="(min-width:720.1px)" fetchpriority="high">
   <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=28">
+  <link rel="stylesheet" href="/style.css?v=29">
 </head>
 <body>
+  <a href="#top" class="skip-link" data-i18n="skip">Aller au contenu</a>
   <header class="site-header">
     <div class="container nav">
       <button type="button" class="menu-btn" id="menu-btn" aria-label="Menu" aria-controls="drawer" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -44,7 +45,7 @@
     </div>
     <div class="status-bar">
       <div class="container status-row">
-        <span class="status-area">📍 <span data-i18n="st_area">Québec et Lévis</span></span>
+        <span class="status-area"><span aria-hidden="true">📍</span> <span data-i18n="st_area">Québec et Lévis</span></span>
         <span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span>
         <button type="button" class="lang-mini" id="lang-mini" aria-label="Switch to English">EN</button>
       </div>
@@ -52,7 +53,7 @@
   </header>
 
   <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
-  <aside class="drawer" id="drawer" aria-label="Menu" inert>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" inert>
     <div class="drawer-head">
       <img src="/images/logo-header.jpg" alt="Services Fiz" height="40">
       <button type="button" class="drawer-close" id="drawer-close" aria-label="Fermer">✕</button>
@@ -62,21 +63,21 @@
       <a href="/soumission/" class="drawer-promo promo-book" data-i18n="cta_quote">Soumission gratuite</a>
       <div class="drawer-promo promo-status"><span class="status-now"><span class="dot"></span><span class="status-text">Fermé pour l'hiver</span></span></div>
       <p class="drawer-label" data-i18n="m_services">Nos services</p>
-        <a href="/services/#ouverture" class="drawer-item"><span data-i18n="s1_title">Ouverture de piscine</span><span class="chev">›</span></a>
-        <a href="/services/#fermeture" class="drawer-item"><span data-i18n="s2_title">Fermeture de piscine</span><span class="chev">›</span></a>
-        <a href="/services/#entretien" class="drawer-item"><span data-i18n="s3_title">Entretien hebdomadaire</span><span class="chev">›</span></a>
-        <a href="/services/#spa" class="drawer-item"><span data-i18n="s4_title">Entretien de spa</span><span class="chev">›</span></a>
-        <a href="/services/#piscine-verte" class="drawer-item"><span data-i18n="s5_title">Piscine verte</span><span class="chev">›</span></a>
+        <a href="/services/#ouverture" class="drawer-item"><span data-i18n="s1_title">Ouverture de piscine</span><span class="chev" aria-hidden="true">›</span></a>
+        <a href="/services/#fermeture" class="drawer-item"><span data-i18n="s2_title">Fermeture de piscine</span><span class="chev" aria-hidden="true">›</span></a>
+        <a href="/services/#entretien" class="drawer-item"><span data-i18n="s3_title">Entretien hebdomadaire</span><span class="chev" aria-hidden="true">›</span></a>
+        <a href="/services/#spa" class="drawer-item"><span data-i18n="s4_title">Entretien de spa</span><span class="chev" aria-hidden="true">›</span></a>
+        <a href="/services/#piscine-verte" class="drawer-item"><span data-i18n="s5_title">Piscine verte</span><span class="chev" aria-hidden="true">›</span></a>
       <p class="drawer-label" data-i18n="m_more">Plus</p>
-      <a href="/realisations/" class="drawer-item"><span data-i18n="m_photos">Photos avant et après</span><span class="chev">›</span></a>
-      <a href="/avis/" class="drawer-item"><span data-i18n="m_reviews">Avis de clients</span><span class="chev">›</span></a>
-      <a href="/faq/" class="drawer-item"><span data-i18n="faq_title">Questions fréquentes</span><span class="chev">›</span></a>
-      <a href="/soumission/" class="drawer-item"><span data-i18n="f_contact_h">Nous joindre</span><span class="chev">›</span></a>
+      <a href="/realisations/" class="drawer-item"><span data-i18n="m_photos">Photos avant et après</span><span class="chev" aria-hidden="true">›</span></a>
+      <a href="/avis/" class="drawer-item"><span data-i18n="m_reviews">Avis de clients</span><span class="chev" aria-hidden="true">›</span></a>
+      <a href="/faq/" class="drawer-item"><span data-i18n="faq_title">Questions fréquentes</span><span class="chev" aria-hidden="true">›</span></a>
+      <a href="/soumission/" class="drawer-item"><span data-i18n="f_contact_h">Nous joindre</span><span class="chev" aria-hidden="true">›</span></a>
       <ul class="drawer-info">
-        <li>📍 <span data-i18n="st_area">Québec et Lévis</span></li>
-        <li>🕖 <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span></li>
-        <li>✉️ <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a></li>
-        <li>🌐 <button type="button" class="drawer-lang" id="drawer-lang">English</button></li>
+        <li><span aria-hidden="true">📍</span> <span data-i18n="st_area">Québec et Lévis</span></li>
+        <li><span aria-hidden="true">🕖</span> <span data-i18n="m_hours">7 h à 20 h, 7 jours sur 7 en saison</span></li>
+        <li><span aria-hidden="true">✉️</span> <a href="mailto:info@servicesfiz.com">info@servicesfiz.com</a></li>
+        <li><span aria-hidden="true">🌐</span> <button type="button" class="drawer-lang" id="drawer-lang">English</button></li>
       </ul>
       <div class="drawer-actions">
         <a href="tel:+15817105494" class="btn btn-ghost" data-i18n="m_call">Appeler</a>
@@ -86,7 +87,7 @@
     </div>
   </aside>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-text">
@@ -97,7 +98,7 @@
             <a href="/soumission/" class="btn" data-i18n="cta_quote">Soumission gratuite</a>
             <a href="tel:+15817105494" class="btn btn-ghost"><span data-i18n="hero_call">Appelez-nous</span> 581-710-5494</a>
           </div>
-          <div class="hero-proof"><span class="stars">★★★★★</span> <span data-i18n="hero_proof">Recommandé à 100 % par nos clients</span></div>
+          <div class="hero-proof"><span class="stars" aria-hidden="true">★★★★★</span> <span data-i18n="hero_proof">Recommandé à 100 % par nos clients</span></div>
         </div>
       </div>
     </section>
@@ -131,7 +132,7 @@
 
     <section class="section">
       <div class="container quote-highlight">
-        <div class="stars big" aria-label="5 étoiles">★★★★★</div>
+        <div class="stars big" role="img" aria-label="5 étoiles">★★★★★</div>
         <blockquote>« Je n'ai jamais vu quelqu'un avoir autant de passion, être dévoué et bien faire son travail. Très respectueux. »</blockquote>
         <p class="quote-by">— Félix L. · <span data-i18n="home_rev_note">5 avis, 100 % recommandé sur Facebook</span></p>
         <a href="/avis/" class="btn btn-ghost" data-i18n="see_reviews">Lire les avis</a>
@@ -197,7 +198,7 @@
     </div>
     <div class="container footer-copy">© <span id="year"></span> Services Fiz S.E.N.C. <a href="/confidentialite/" class="footer-legal" data-i18n="privacy_link">Politique de confidentialité</a></div>
   </footer>
-  <script src="/lang.js?v=28"></script>
-  <script src="/menu.js?v=4"></script>
+  <script src="/lang.js?v=29"></script>
+  <script src="/menu.js?v=5"></script>
 </body>
 </html>

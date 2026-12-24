@@ -3,7 +3,7 @@ Edit src/partials (header, footer) and src/pages, never the generated HTML."""
 from PIL import Image, ImageOps
 import json, os, re
 
-V = {"css": 28, "lang": 28, "menu": 4, "form": 5}
+V = {"css": 29, "lang": 29, "menu": 5, "form": 6}
 ROOT = os.path.dirname(os.path.abspath(__file__))
 def read(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 
@@ -84,7 +84,7 @@ for name in sorted(os.listdir(os.path.join(ROOT, "src/pages"))):
     scripts = '  <script src="/lang.js?v={lang}"></script>\n  <script src="/menu.js?v={menu}"></script>\n'
     if meta.get("form"):
         scripts += '  <script src="/form.js?v={form}"></script>\n'
-    html = (HEAD.format(css=V["css"], preload=(HERO if name == "index.html" else ""), canon=("" if meta["path"] == "index.html" else meta["path"].replace("index.html", "")), robots=("\n  <meta name=\"robots\" content=\"noindex\">" if meta["path"] == "404.html" else ""), **meta) + h + "\n  <main id=\"top\">\n" + body + "  </main>\n\n"
+    html = (HEAD.format(css=V["css"], preload=(HERO if name == "index.html" else ""), canon=("" if meta["path"] == "index.html" else meta["path"].replace("index.html", "")), robots=("\n  <meta name=\"robots\" content=\"noindex\">" if meta["path"] == "404.html" else ""), **meta) + h + "\n  <main id=\"top\" tabindex=\"-1\">\n" + body + "  </main>\n\n"
             + footer + scripts.format(**V) + "</body>\n</html>\n")
     if meta["path"] == "404.html":
         html = html.replace('  <link rel="canonical" href="https://servicesfiz.com/404.html">\n', "")
