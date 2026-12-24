@@ -15,7 +15,7 @@ var EN = {
   hero_cta: "Book your spring opening", hero_call: "Call",
   services_title: "Our services",
   services_lead: "Everything your pool or spa needs, from the first swim to the last.",
-  s1_title: "Pool opening", s1_text: "Cover removal, equipment start-up, cleaning and water balancing so you're ready to swim.",
+  s1_title: "Pool opening", s1_text: "Cover removal, equipment start-up, cleaning and a starting treatment to clear the water. Full water balancing is not included.",
   s2_title: "Pool closing", s2_text: "Winterizing lines and equipment, water treatment and cover installation.",
   s3_title: "Weekly maintenance", s3_text: "Vacuuming, skimming, filter care and water testing on a regular schedule.",
   s4_title: "Spa care", s4_text: "Draining, cleaning, filter changes and water treatment for spas and hot tubs.",
