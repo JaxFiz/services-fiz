@@ -3,7 +3,7 @@ Edit src/partials (header, footer) and src/pages, never the generated HTML."""
 from PIL import Image, ImageOps
 import json, os, re
 
-V = {"css": 29, "lang": 29, "menu": 5, "form": 6}
+V = {"css": 30, "lang": 30, "menu": 5, "form": 6}
 ROOT = os.path.dirname(os.path.abspath(__file__))
 def read(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 

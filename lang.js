@@ -41,7 +41,7 @@ var EN = {
   home_ba_kicker: "Before / after", home_ba_title: "From green water to crystal clear", home_rev_note: "5 reviews, 100% recommended on Facebook",
   pp_title: "Privacy policy",
   pp_lead: "How Services Fiz protects your personal information.",
-  pp_updated: "Last updated: December 20, 2026",
+  pp_updated: "Last updated: December 23, 2026",
   privacy_link: "Privacy policy",
   form_note: "Your information is only used to answer your request. It is never sold or shared for advertising.",
   pp_who_t: "Who we are",
