@@ -5,7 +5,7 @@
   var btn = document.getElementById("menu-btn");
   function setOpen(on) {
     drawer.classList.toggle("open", on);
-    drawer.setAttribute("aria-hidden", on ? "false" : "true");
+    drawer.inert = !on;
     btn.setAttribute("aria-expanded", on ? "true" : "false");
     backdrop.hidden = !on;
     document.body.classList.toggle("drawer-on", on);
