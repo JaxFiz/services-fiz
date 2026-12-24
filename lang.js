@@ -175,7 +175,10 @@ setInterval(updateStatus, 60000);
 
 var saved = null;
 try { saved = localStorage.getItem("lang"); } catch (e) {}
-var deviceLang = (navigator.language || "fr").toLowerCase();
+// Search engines render pages with an English browser but state no language preference:
+// they get the page's default language, French, so Google shows French results.
+var isCrawler = /bot\b|crawler|spider|google-inspectiontool/i.test(navigator.userAgent);
+var deviceLang = isCrawler ? "fr" : (navigator.language || "fr").toLowerCase();
 var currentLang = "fr";
 setLang(saved || (deviceLang.indexOf("en") === 0 ? "en" : "fr"));
 
